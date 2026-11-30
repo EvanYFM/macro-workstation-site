@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T04:12:11.475Z",
+  "generatedAt": "2026-11-30T02:36:01.446Z",
   "source": "public/data/history",
   "series": [
     "trend",
@@ -338,6 +338,16 @@
         "date": "2026-11-24",
         "ust2": 4.63,
         "ust10": 4.91
+      },
+      {
+        "date": "2026-11-25",
+        "ust2": 4.61,
+        "ust10": 4.85
+      },
+      {
+        "date": "2026-11-27",
+        "ust2": 4.69,
+        "ust10": 4.94
       }
     ],
     "liquidityTrend": [
@@ -415,6 +425,10 @@
       {
         "date": "2026-11-18",
         "reserves": 2.979656
+      },
+      {
+        "date": "2026-11-25",
+        "reserves": 2.963667
       }
     ],
     "creditSpreadTrend": [
@@ -795,6 +809,24 @@
         "cccOas": 13.87,
         "bbbOas": 1.2,
         "cccBbbOas": 12.67
+      },
+      {
+        "date": "2026-11-24",
+        "cccOas": 14.05,
+        "bbbOas": 1.22,
+        "cccBbbOas": 12.83
+      },
+      {
+        "date": "2026-11-25",
+        "cccOas": 14.17,
+        "bbbOas": 1.24,
+        "cccBbbOas": 12.93
+      },
+      {
+        "date": "2026-11-26",
+        "cccOas": 14.17,
+        "bbbOas": 1.24,
+        "cccBbbOas": 12.93
       }
     ],
     "moveTrend": [
@@ -1025,6 +1057,14 @@
       {
         "date": "2026-11-24",
         "move": 98.84
+      },
+      {
+        "date": "2026-11-25",
+        "move": 97.54
+      },
+      {
+        "date": "2026-11-27",
+        "move": 95.3
       }
     ],
     "indicatorTrend": [
@@ -1243,6 +1283,14 @@
         "vix": 26.36,
         "brent": 87.5,
         "ust2": 4.63
+      },
+      {
+        "date": "2026-11-30",
+        "tips10": 2.79,
+        "ust10": 4.94,
+        "vix": 23.81,
+        "brent": 91.0999984741211,
+        "ust2": 4.69
       }
     ]
   },
@@ -1253,29 +1301,29 @@
       "last": "2026-07-20"
     },
     "rateTrend": {
-      "points": 57,
+      "points": 59,
       "first": "2026-08-31",
-      "last": "2026-11-24"
+      "last": "2026-11-27"
     },
     "liquidityTrend": {
-      "points": 17,
+      "points": 18,
       "first": "2026-07-29",
-      "last": "2026-11-18"
+      "last": "2026-11-25"
     },
     "creditSpreadTrend": {
-      "points": 63,
+      "points": 66,
       "first": "2026-08-27",
-      "last": "2026-11-23"
+      "last": "2026-11-26"
     },
     "moveTrend": {
-      "points": 57,
+      "points": 59,
       "first": "2026-08-31",
-      "last": "2026-11-24"
+      "last": "2026-11-27"
     },
     "indicatorTrend": {
-      "points": 27,
+      "points": 28,
       "first": "2026-09-09",
-      "last": "2026-11-25"
+      "last": "2026-11-30"
     }
   }
 }

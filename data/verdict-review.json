@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T16:44:52.564Z",
+  "generatedAt": "2026-11-30T02:36:01.558Z",
   "proxies": {
     "gold": "gold",
     "silver": "silver",
@@ -1059,6 +1059,248 @@
       ],
       "hits": 3,
       "total": 4
+    },
+    {
+      "date": "2026-11-20",
+      "checkDate": "2026-11-30",
+      "rows": [
+        {
+          "asset": "silver",
+          "name": "白银",
+          "call": "bear",
+          "callLabel": "偏空",
+          "changePct": 6.46,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.795,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "oil",
+          "name": "原油",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 1.1,
+          "hit": false,
+          "labCall": "bull",
+          "labHit": true,
+          "labPercentile": 0.063,
+          "up": true,
+          "pastUp": false,
+          "callPrev": null
+        },
+        {
+          "asset": "bonds",
+          "name": "债券",
+          "call": "bull",
+          "callLabel": "中性偏多",
+          "changePct": -1.98,
+          "hit": true,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.659,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "usd",
+          "name": "美元",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 0.33,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": false,
+          "labPercentile": 0.977,
+          "up": true,
+          "pastUp": true,
+          "callPrev": "bull"
+        }
+      ],
+      "hits": 1,
+      "total": 4
+    },
+    {
+      "date": "2026-11-21",
+      "checkDate": "2026-11-30",
+      "rows": [
+        {
+          "asset": "silver",
+          "name": "白银",
+          "call": "bear",
+          "callLabel": "偏空",
+          "changePct": 7.85,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.717,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "bonds",
+          "name": "债券",
+          "call": "bull",
+          "callLabel": "中性偏多",
+          "changePct": 0.41,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": true,
+          "labPercentile": 0.109,
+          "up": false,
+          "pastUp": false,
+          "callPrev": "bull"
+        },
+        {
+          "asset": "usd",
+          "name": "美元",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 0.34,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": false,
+          "labPercentile": 0.935,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        }
+      ],
+      "hits": 0,
+      "total": 3
+    },
+    {
+      "date": "2026-11-22",
+      "checkDate": "2026-11-30",
+      "rows": [
+        {
+          "asset": "silver",
+          "name": "白银",
+          "call": "bear",
+          "callLabel": "偏空",
+          "changePct": 7.76,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.708,
+          "up": true,
+          "pastUp": true,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "oil",
+          "name": "原油",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 1.28,
+          "hit": false,
+          "labCall": "bull",
+          "labHit": true,
+          "labPercentile": 0.15,
+          "up": true,
+          "pastUp": false,
+          "callPrev": null
+        },
+        {
+          "asset": "bonds",
+          "name": "债券",
+          "call": "bull",
+          "callLabel": "中性偏多",
+          "changePct": 0.41,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": true,
+          "labPercentile": 0.125,
+          "up": false,
+          "pastUp": false,
+          "callPrev": "bull"
+        },
+        {
+          "asset": "usd",
+          "name": "美元",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 0.34,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": false,
+          "labPercentile": 0.917,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        }
+      ],
+      "hits": 0,
+      "total": 4
+    },
+    {
+      "date": "2026-11-23",
+      "checkDate": "2026-11-30",
+      "rows": [
+        {
+          "asset": "silver",
+          "name": "白银",
+          "call": "bear",
+          "callLabel": "偏空",
+          "changePct": 7.76,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.7,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "oil",
+          "name": "原油",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 1.28,
+          "hit": false,
+          "labCall": "bull",
+          "labHit": true,
+          "labPercentile": 0.182,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        },
+        {
+          "asset": "bonds",
+          "name": "债券",
+          "call": "bull",
+          "callLabel": "中性偏多",
+          "changePct": 0.41,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": true,
+          "labPercentile": 0.14,
+          "up": false,
+          "pastUp": false,
+          "callPrev": "bull"
+        },
+        {
+          "asset": "usd",
+          "name": "美元",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 0.34,
+          "hit": false,
+          "labCall": "bear",
+          "labHit": false,
+          "labPercentile": 0.9,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bear"
+        }
+      ],
+      "hits": 0,
+      "total": 4
     }
   ],
   "byAsset": {
@@ -1100,179 +1342,179 @@
     },
     "silver": {
       "name": "白银",
-      "total": 17,
+      "total": 21,
       "hits": 12,
-      "hitRate": 70.6,
+      "hitRate": 57.1,
       "lab": {
         "hits": 5,
         "total": 6,
         "rate": 83.3
       },
       "avgFavorable": 6.54,
-      "avgAdverse": 3.84,
+      "avgAdverse": 5.45,
       "benchmarks": {
         "bull": {
-          "hits": 3,
-          "total": 17,
-          "rate": 17.6
+          "hits": 7,
+          "total": 21,
+          "rate": 33.3
         },
         "bear": {
           "hits": 14,
-          "total": 17,
-          "rate": 82.4
+          "total": 21,
+          "rate": 66.7
         },
         "persist": {
           "hits": 10,
-          "total": 13,
-          "rate": 76.9
+          "total": 17,
+          "rate": 58.8
         },
         "momentum": {
-          "hits": 7,
-          "total": 16,
-          "rate": 43.8
+          "hits": 8,
+          "total": 20,
+          "rate": 40
         }
       },
-      "edgeVsBestBenchmark": -11.8
+      "edgeVsBestBenchmark": -9.6
     },
     "oil": {
       "name": "原油",
-      "total": 15,
+      "total": 18,
       "hits": 10,
-      "hitRate": 66.7,
+      "hitRate": 55.6,
       "lab": {
-        "hits": 0,
-        "total": 0,
-        "rate": null
+        "hits": 3,
+        "total": 3,
+        "rate": 100
       },
       "avgFavorable": 6.2,
-      "avgAdverse": 4.94,
+      "avgAdverse": 3.54,
       "benchmarks": {
         "bull": {
-          "hits": 9,
-          "total": 15,
-          "rate": 60
+          "hits": 12,
+          "total": 18,
+          "rate": 66.7
         },
         "bear": {
           "hits": 6,
-          "total": 15,
-          "rate": 40
+          "total": 18,
+          "rate": 33.3
         },
         "persist": {
-          "hits": 9,
-          "total": 13,
-          "rate": 69.2
-        },
-        "momentum": {
           "hits": 9,
           "total": 14,
           "rate": 64.3
+        },
+        "momentum": {
+          "hits": 9,
+          "total": 17,
+          "rate": 52.9
         }
       },
-      "edgeVsBestBenchmark": -2.5
+      "edgeVsBestBenchmark": -11.1
     },
     "bonds": {
       "name": "债券",
-      "total": 20,
-      "hits": 11,
-      "hitRate": 55,
+      "total": 24,
+      "hits": 12,
+      "hitRate": 50,
       "lab": {
-        "hits": 6,
-        "total": 8,
-        "rate": 75
+        "hits": 9,
+        "total": 11,
+        "rate": 81.8
       },
-      "avgFavorable": 3.67,
-      "avgAdverse": 3.11,
+      "avgFavorable": 3.53,
+      "avgAdverse": 2.43,
       "benchmarks": {
         "bull": {
-          "hits": 10,
-          "total": 20,
-          "rate": 50
+          "hits": 11,
+          "total": 24,
+          "rate": 45.8
         },
         "bear": {
-          "hits": 10,
-          "total": 20,
-          "rate": 50
+          "hits": 13,
+          "total": 24,
+          "rate": 54.2
         },
         "persist": {
           "hits": 8,
-          "total": 18,
-          "rate": 44.4
+          "total": 22,
+          "rate": 36.4
         },
         "momentum": {
-          "hits": 10,
-          "total": 19,
-          "rate": 52.6
+          "hits": 13,
+          "total": 23,
+          "rate": 56.5
         }
       },
-      "edgeVsBestBenchmark": 2.4
+      "edgeVsBestBenchmark": -6.5
     },
     "usd": {
       "name": "美元",
-      "total": 7,
+      "total": 11,
       "hits": 3,
-      "hitRate": 42.9,
+      "hitRate": 27.3,
       "lab": {
         "hits": 1,
-        "total": 4,
-        "rate": 25
+        "total": 8,
+        "rate": 12.5
       },
       "avgFavorable": 0.61,
-      "avgAdverse": 0.54,
+      "avgAdverse": 0.44,
       "benchmarks": {
         "bull": {
-          "hits": 6,
-          "total": 7,
-          "rate": 85.7
+          "hits": 10,
+          "total": 11,
+          "rate": 90.9
         },
         "bear": {
           "hits": 1,
-          "total": 7,
-          "rate": 14.3
+          "total": 11,
+          "rate": 9.1
         },
         "persist": {
-          "hits": 3,
-          "total": 6,
-          "rate": 50
+          "hits": 4,
+          "total": 10,
+          "rate": 40
         },
         "momentum": {
-          "hits": 3,
-          "total": 7,
-          "rate": 42.9
+          "hits": 4,
+          "total": 11,
+          "rate": 36.4
         }
       },
-      "edgeVsBestBenchmark": -42.8
+      "edgeVsBestBenchmark": -63.6
     }
   },
   "summary": {
-    "samples": 21,
-    "hits": 38,
-    "total": 63,
-    "hitRate": 60.3,
+    "samples": 25,
+    "hits": 39,
+    "total": 78,
+    "hitRate": 50,
     "lab": {
-      "hits": 13,
-      "total": 20,
-      "rate": 65
+      "hits": 19,
+      "total": 30,
+      "rate": 63.3
     },
     "benchmarks": {
       "bull": {
-        "hits": 29,
-        "total": 63,
-        "rate": 46
+        "hits": 41,
+        "total": 78,
+        "rate": 52.6
       },
       "bear": {
-        "hits": 34,
-        "total": 63,
-        "rate": 54
+        "hits": 37,
+        "total": 78,
+        "rate": 47.4
       },
       "persist": {
-        "hits": 30,
-        "total": 51,
-        "rate": 58.8
+        "hits": 31,
+        "total": 64,
+        "rate": 48.4
       },
       "momentum": {
-        "hits": 31,
-        "total": 60,
-        "rate": 51.7
+        "hits": 36,
+        "total": 75,
+        "rate": 48
       }
     },
     "windowDays": {
