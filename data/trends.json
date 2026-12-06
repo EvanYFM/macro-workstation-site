@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:52:24.605Z",
+  "generatedAt": "2026-12-06T10:04:36.092Z",
   "source": "public/data/history",
   "series": [
     "trend",
@@ -353,6 +353,21 @@
         "date": "2026-11-30",
         "ust2": 4.74,
         "ust10": 4.93
+      },
+      {
+        "date": "2026-12-01",
+        "ust2": 4.84,
+        "ust10": 5.06
+      },
+      {
+        "date": "2026-12-02",
+        "ust2": 4.86,
+        "ust10": 5.07
+      },
+      {
+        "date": "2026-12-03",
+        "ust2": 4.86,
+        "ust10": 5.08
       }
     ],
     "liquidityTrend": [
@@ -434,6 +449,10 @@
       {
         "date": "2026-11-25",
         "reserves": 2.963667
+      },
+      {
+        "date": "2026-12-02",
+        "reserves": 2.905422
       }
     ],
     "creditSpreadTrend": [
@@ -838,6 +857,30 @@
         "cccOas": 14.09,
         "bbbOas": 1.22,
         "cccBbbOas": 12.87
+      },
+      {
+        "date": "2026-11-30",
+        "cccOas": 13.71,
+        "bbbOas": 1.21,
+        "cccBbbOas": 12.5
+      },
+      {
+        "date": "2026-12-01",
+        "cccOas": 13.53,
+        "bbbOas": 1.2,
+        "cccBbbOas": 12.33
+      },
+      {
+        "date": "2026-12-02",
+        "cccOas": 13.46,
+        "bbbOas": 1.18,
+        "cccBbbOas": 12.28
+      },
+      {
+        "date": "2026-12-03",
+        "cccOas": 13.5,
+        "bbbOas": 1.17,
+        "cccBbbOas": 12.33
       }
     ],
     "moveTrend": [
@@ -1080,6 +1123,22 @@
       {
         "date": "2026-11-30",
         "move": 94.37
+      },
+      {
+        "date": "2026-12-01",
+        "move": 90.55
+      },
+      {
+        "date": "2026-12-02",
+        "move": 89.43
+      },
+      {
+        "date": "2026-12-03",
+        "move": 92.72
+      },
+      {
+        "date": "2026-12-04",
+        "move": 90.43
       }
     ],
     "indicatorTrend": [
@@ -1314,6 +1373,14 @@
         "vix": 21.96,
         "brent": 89.1500015258789,
         "ust2": 4.74
+      },
+      {
+        "date": "2026-12-06",
+        "tips10": 2.95,
+        "ust10": 5.08,
+        "vix": 21.67,
+        "brent": 91.62999725341797,
+        "ust2": 4.86
       }
     ]
   },
@@ -1324,29 +1391,29 @@
       "last": "2026-07-20"
     },
     "rateTrend": {
-      "points": 60,
+      "points": 63,
       "first": "2026-08-31",
-      "last": "2026-11-30"
+      "last": "2026-12-03"
     },
     "liquidityTrend": {
-      "points": 18,
+      "points": 19,
       "first": "2026-07-29",
-      "last": "2026-11-25"
+      "last": "2026-12-02"
     },
     "creditSpreadTrend": {
-      "points": 67,
+      "points": 71,
       "first": "2026-08-27",
-      "last": "2026-11-27"
+      "last": "2026-12-03"
     },
     "moveTrend": {
-      "points": 60,
+      "points": 64,
       "first": "2026-08-31",
-      "last": "2026-11-30"
+      "last": "2026-12-04"
     },
     "indicatorTrend": {
-      "points": 29,
+      "points": 30,
       "first": "2026-09-09",
-      "last": "2026-12-01"
+      "last": "2026-12-06"
     }
   }
 }

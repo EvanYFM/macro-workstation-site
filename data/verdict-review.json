@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:52:24.723Z",
+  "generatedAt": "2026-12-06T10:04:36.213Z",
   "proxies": {
     "gold": "gold",
     "silver": "silver",
@@ -1337,31 +1337,67 @@
       ],
       "hits": 0,
       "total": 2
+    },
+    {
+      "date": "2026-11-25",
+      "checkDate": "2026-12-06",
+      "rows": [
+        {
+          "asset": "gold",
+          "name": "黄金",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 6.69,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.741,
+          "up": true,
+          "pastUp": false,
+          "callPrev": null
+        },
+        {
+          "asset": "oil",
+          "name": "原油",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": 4.72,
+          "hit": false,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.231,
+          "up": true,
+          "pastUp": true,
+          "callPrev": "bear"
+        }
+      ],
+      "hits": 0,
+      "total": 2
     }
   ],
   "byAsset": {
     "gold": {
       "name": "黄金",
-      "total": 4,
+      "total": 5,
       "hits": 2,
-      "hitRate": 50,
+      "hitRate": 40,
       "lab": {
         "hits": 1,
         "total": 2,
         "rate": 50
       },
       "avgFavorable": 6.94,
-      "avgAdverse": 0.88,
+      "avgAdverse": 2.81,
       "benchmarks": {
         "bull": {
-          "hits": 1,
-          "total": 4,
-          "rate": 25
+          "hits": 2,
+          "total": 5,
+          "rate": 40
         },
         "bear": {
           "hits": 3,
-          "total": 4,
-          "rate": 75
+          "total": 5,
+          "rate": 60
         },
         "persist": {
           "hits": 0,
@@ -1370,11 +1406,11 @@
         },
         "momentum": {
           "hits": 2,
-          "total": 4,
-          "rate": 50
+          "total": 5,
+          "rate": 40
         }
       },
-      "edgeVsBestBenchmark": -25
+      "edgeVsBestBenchmark": -20
     },
     "silver": {
       "name": "白银",
@@ -1414,39 +1450,39 @@
     },
     "oil": {
       "name": "原油",
-      "total": 19,
+      "total": 20,
       "hits": 10,
-      "hitRate": 52.6,
+      "hitRate": 50,
       "lab": {
         "hits": 3,
         "total": 3,
         "rate": 100
       },
       "avgFavorable": 6.2,
-      "avgAdverse": 3.51,
+      "avgAdverse": 3.64,
       "benchmarks": {
         "bull": {
-          "hits": 13,
-          "total": 19,
-          "rate": 68.4
+          "hits": 14,
+          "total": 20,
+          "rate": 70
         },
         "bear": {
           "hits": 6,
-          "total": 19,
-          "rate": 31.6
+          "total": 20,
+          "rate": 30
         },
         "persist": {
           "hits": 9,
-          "total": 15,
-          "rate": 60
+          "total": 16,
+          "rate": 56.3
         },
         "momentum": {
-          "hits": 9,
-          "total": 18,
-          "rate": 50
+          "hits": 10,
+          "total": 19,
+          "rate": 52.6
         }
       },
-      "edgeVsBestBenchmark": -15.8
+      "edgeVsBestBenchmark": -20
     },
     "bonds": {
       "name": "债券",
@@ -1522,10 +1558,10 @@
     }
   },
   "summary": {
-    "samples": 26,
+    "samples": 27,
     "hits": 39,
-    "total": 80,
-    "hitRate": 48.8,
+    "total": 82,
+    "hitRate": 47.6,
     "lab": {
       "hits": 19,
       "total": 30,
@@ -1533,23 +1569,23 @@
     },
     "benchmarks": {
       "bull": {
-        "hits": 43,
-        "total": 80,
-        "rate": 53.8
+        "hits": 45,
+        "total": 82,
+        "rate": 54.9
       },
       "bear": {
         "hits": 37,
-        "total": 80,
-        "rate": 46.3
+        "total": 82,
+        "rate": 45.1
       },
       "persist": {
         "hits": 31,
-        "total": 66,
-        "rate": 47
+        "total": 67,
+        "rate": 46.3
       },
       "momentum": {
-        "hits": 37,
-        "total": 77,
+        "hits": 38,
+        "total": 79,
         "rate": 48.1
       }
     },

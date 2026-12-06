@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "period": "2026-12-01",
-  "generatedAt": "2026-12-01T16:52:09+08:00",
-  "dataAsOf": "2026-12-01",
+  "period": "2026-12-06",
+  "generatedAt": "2026-12-06T18:04:13+08:00",
+  "dataAsOf": "2026-12-06",
   "lens": "先看流动性水位，再看信用传导，最后看资产定价。",
   "layers": [
     {
@@ -11,27 +11,27 @@
       "items": [
         {
           "name": "银行准备金",
-          "value": "$2.964tn",
-          "change": "-16bn",
-          "dataDate": "2026-11-25"
+          "value": "$2.905tn",
+          "change": "-58bn",
+          "dataDate": "2026-12-02"
         },
         {
           "name": "ON RRP",
-          "value": "$0.24bn",
-          "change": "-0.11bn",
-          "dataDate": "2026-11-30"
+          "value": "$0.50bn",
+          "change": "-0.44bn",
+          "dataDate": "2026-12-04"
         },
         {
           "name": "SOFR-IORB",
-          "value": "+8bp",
-          "change": "+3bp",
-          "dataDate": "2026-11-27"
+          "value": "+3bp",
+          "change": "-6bp",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "TGA（日终余额）",
-          "value": "$966bn",
-          "change": "+42bn",
-          "dataDate": "2026-11-27"
+          "value": "$888bn",
+          "change": "-57bn",
+          "dataDate": "2026-12-03"
         }
       ]
     },
@@ -41,33 +41,33 @@
       "items": [
         {
           "name": "HY OAS",
-          "value": "3.68%",
-          "change": "-9bp",
-          "dataDate": "2026-11-27"
+          "value": "3.48%",
+          "change": "持平",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "HY · BB 档 OAS",
-          "value": "2.19%",
-          "change": "-9bp",
-          "dataDate": "2026-11-27"
+          "value": "2.04%",
+          "change": "0bp",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "HY · B 档 OAS",
-          "value": "4.04%",
-          "change": "-9bp",
-          "dataDate": "2026-11-27"
+          "value": "3.81%",
+          "change": "0bp",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "CCC及以下 OAS",
-          "value": "14.09%",
-          "change": "-8bp",
-          "dataDate": "2026-11-27"
+          "value": "13.50%",
+          "change": "+4bp",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "CCC-BBB OAS",
-          "value": "12.87%",
-          "change": "-6bp",
-          "dataDate": "2026-11-27"
+          "value": "12.33%",
+          "change": "+5bp",
+          "dataDate": "2026-12-03"
         }
       ]
     },
@@ -77,44 +77,39 @@
       "items": [
         {
           "name": "10Y TIPS",
-          "value": "2.78%",
-          "change": "-1bp",
-          "dataDate": "2026-11-30"
+          "value": "2.95%",
+          "change": "+4bp",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "美国 2Y 国债利率",
-          "value": "4.740%",
-          "change": "+5bp",
-          "dataDate": "2026-11-30"
+          "value": "4.860%",
+          "change": "持平",
+          "dataDate": "2026-12-03"
         },
         {
           "name": "DXY",
-          "value": "104.205",
-          "change": "-0.18%",
-          "dataDate": "2026-12-01"
+          "value": "104.900",
+          "change": "-0.13%",
+          "dataDate": "2026-12-04"
         },
         {
           "name": "COMEX 黄金",
-          "value": "$3,675.80",
-          "change": "+0.27%",
-          "dataDate": "2026-12-01"
+          "value": "$3,783.30",
+          "change": "+0.33%",
+          "dataDate": "2026-12-04"
         }
       ]
     }
   ],
   "judgements": [
-    "美国利率整体上行：2Y 4.690%（较上期 +6bp）、10Y 4.940%（+3bp）。黄金 $3,683.10（+137.10），但金价与利率同向，反向关系本期背离，不能据此归因。",
-    "DXY 104.218（+0.23）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
+    "美国利率分化：2Y 4.740%（较上期 +5bp）、10Y 4.930%（-1bp）。",
+    "DXY 104.205（+0.04）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
     "美国通胀：CPI — / —（2026-10）、PCE 3.8% / 3.3%（2026-10）。本期 CPI 同比未发布（BLS 说明 2025 年 10 月缺少基期，多数序列无法计算同比），只能用环比判断，不能据此说同比回落。环比与同比口径不同，不能用单个月份确认趋势反转。",
     "中国：PMI 49.4 / 49.7（2026年11月份）跌破荣枯线；工业 4.8% 与固投 -17.8% 的背离仍在，生产端与投资端不同步。"
   ],
   "hypotheses": [],
   "nextCheck": [
-    {
-      "date": "2026-12-04",
-      "time": "2026-12-04T13:30:00Z",
-      "name": "美国非农就业（BLS）"
-    },
     {
       "date": "2026-12-09",
       "time": "2026-12-09T18:00:00Z",
@@ -141,17 +136,17 @@
   "watchOnly": [
     {
       "name": "金融条件指数（NFCI）",
-      "value": "-0.444",
-      "change": "+0.006",
-      "dataDate": "2026-11-20"
+      "value": "-0.407",
+      "change": "+0.013",
+      "dataDate": "2026-11-27"
     },
     {
       "name": "周度经济指数（WEI）",
-      "value": "3.36%",
-      "change": "+0.130",
-      "dataDate": "2026-11-21"
+      "value": "3.75%",
+      "change": "+0.230",
+      "dataDate": "2026-11-28"
     }
   ],
   "sourceUrl": "https://evanyfm.github.io/macro-workstation-site/#overview",
-  "validityNote": "本卡反映 2026-12-01 及之前已发布的读数；晚于该日的价格变化不由本卡解释。"
+  "validityNote": "本卡反映 2026-12-06 及之前已发布的读数；晚于该日的价格变化不由本卡解释。"
 }
