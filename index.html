@@ -1530,7 +1530,7 @@ function renderOverview(){
   h += '</div></section>';
   /* 6. 市场结果层 */
   h += '<section class="blk rv d1">';
-  h += lineHead('市场结果层', 'Market Result Layer', '利率和汇率已归入六变量页，此处只保留权益与商品结果');
+  h += lineHead('商品定价层', 'Commodity Pricing', '权益指数已移交美股站（日频）；此处只保留商品，用于周月尺度的宏观定价判断');
   S.marketGroups.filter(function(g){ return g.id === 'stocks' || g.id === 'commodities'; }).forEach(function(g){
     h += '<div class="mgroup"><div class="gh"><h3>' + esc(g.name) + '</h3>';
     if (g.id === 'stocks') h += '<span class="en">Equities</span>';
