@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:00:56.605Z",
+  "generatedAt": "2026-12-11T11:06:07.789Z",
   "proxies": {
     "gold": "gold",
     "silver": "silver",
@@ -1437,31 +1437,81 @@
       ],
       "hits": 3,
       "total": 4
+    },
+    {
+      "date": "2026-12-01",
+      "checkDate": "2026-12-11",
+      "rows": [
+        {
+          "asset": "gold",
+          "name": "黄金",
+          "call": "bull",
+          "callLabel": "偏多",
+          "changePct": 2.1,
+          "hit": true,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.672,
+          "up": true,
+          "pastUp": false,
+          "callPrev": null
+        },
+        {
+          "asset": "silver",
+          "name": "白银",
+          "call": "bull",
+          "callLabel": "偏多",
+          "changePct": 0.09,
+          "hit": true,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.672,
+          "up": true,
+          "pastUp": false,
+          "callPrev": "bull"
+        },
+        {
+          "asset": "oil",
+          "name": "原油",
+          "call": "bear",
+          "callLabel": "中性偏空",
+          "changePct": -6.69,
+          "hit": true,
+          "labCall": "neutral",
+          "labHit": null,
+          "labPercentile": 0.467,
+          "up": false,
+          "pastUp": false,
+          "callPrev": "bear"
+        }
+      ],
+      "hits": 3,
+      "total": 3
     }
   ],
   "byAsset": {
     "gold": {
       "name": "黄金",
-      "total": 5,
-      "hits": 2,
-      "hitRate": 40,
+      "total": 6,
+      "hits": 3,
+      "hitRate": 50,
       "lab": {
         "hits": 1,
         "total": 2,
         "rate": 50
       },
-      "avgFavorable": 6.94,
+      "avgFavorable": 5.32,
       "avgAdverse": 2.81,
       "benchmarks": {
         "bull": {
-          "hits": 2,
-          "total": 5,
-          "rate": 40
+          "hits": 3,
+          "total": 6,
+          "rate": 50
         },
         "bear": {
           "hits": 3,
-          "total": 5,
-          "rate": 60
+          "total": 6,
+          "rate": 50
         },
         "persist": {
           "hits": 0,
@@ -1470,34 +1520,70 @@
         },
         "momentum": {
           "hits": 2,
-          "total": 5,
-          "rate": 40
+          "total": 6,
+          "rate": 33.3
         }
       },
-      "edgeVsBestBenchmark": -20
+      "edgeVsBestBenchmark": 0
     },
     "silver": {
       "name": "白银",
-      "total": 23,
-      "hits": 13,
-      "hitRate": 56.5,
+      "total": 24,
+      "hits": 14,
+      "hitRate": 58.3,
       "lab": {
         "hits": 5,
         "total": 6,
         "rate": 83.3
       },
-      "avgFavorable": 6.31,
+      "avgFavorable": 5.86,
       "avgAdverse": 5.31,
       "benchmarks": {
         "bull": {
-          "hits": 9,
-          "total": 23,
-          "rate": 39.1
+          "hits": 10,
+          "total": 24,
+          "rate": 41.7
         },
         "bear": {
           "hits": 14,
+          "total": 24,
+          "rate": 58.3
+        },
+        "persist": {
+          "hits": 11,
+          "total": 19,
+          "rate": 57.9
+        },
+        "momentum": {
+          "hits": 10,
           "total": 23,
-          "rate": 60.9
+          "rate": 43.5
+        }
+      },
+      "edgeVsBestBenchmark": 0
+    },
+    "oil": {
+      "name": "原油",
+      "total": 22,
+      "hits": 11,
+      "hitRate": 50,
+      "lab": {
+        "hits": 3,
+        "total": 3,
+        "rate": 100
+      },
+      "avgFavorable": 6.24,
+      "avgAdverse": 3.48,
+      "benchmarks": {
+        "bull": {
+          "hits": 15,
+          "total": 22,
+          "rate": 68.2
+        },
+        "bear": {
+          "hits": 7,
+          "total": 22,
+          "rate": 31.8
         },
         "persist": {
           "hits": 10,
@@ -1505,48 +1591,12 @@
           "rate": 55.6
         },
         "momentum": {
-          "hits": 10,
-          "total": 22,
-          "rate": 45.5
+          "hits": 12,
+          "total": 21,
+          "rate": 57.1
         }
       },
-      "edgeVsBestBenchmark": -4.4
-    },
-    "oil": {
-      "name": "原油",
-      "total": 21,
-      "hits": 10,
-      "hitRate": 47.6,
-      "lab": {
-        "hits": 3,
-        "total": 3,
-        "rate": 100
-      },
-      "avgFavorable": 6.2,
-      "avgAdverse": 3.48,
-      "benchmarks": {
-        "bull": {
-          "hits": 15,
-          "total": 21,
-          "rate": 71.4
-        },
-        "bear": {
-          "hits": 6,
-          "total": 21,
-          "rate": 28.6
-        },
-        "persist": {
-          "hits": 9,
-          "total": 17,
-          "rate": 52.9
-        },
-        "momentum": {
-          "hits": 11,
-          "total": 20,
-          "rate": 55
-        }
-      },
-      "edgeVsBestBenchmark": -23.8
+      "edgeVsBestBenchmark": -18.2
     },
     "bonds": {
       "name": "债券",
@@ -1622,10 +1672,10 @@
     }
   },
   "summary": {
-    "samples": 28,
-    "hits": 42,
-    "total": 86,
-    "hitRate": 48.8,
+    "samples": 29,
+    "hits": 45,
+    "total": 89,
+    "hitRate": 50.6,
     "lab": {
       "hits": 19,
       "total": 31,
@@ -1633,24 +1683,24 @@
     },
     "benchmarks": {
       "bull": {
-        "hits": 48,
-        "total": 86,
-        "rate": 55.8
+        "hits": 50,
+        "total": 89,
+        "rate": 56.2
       },
       "bear": {
-        "hits": 38,
-        "total": 86,
-        "rate": 44.2
+        "hits": 39,
+        "total": 89,
+        "rate": 43.8
       },
       "persist": {
-        "hits": 31,
-        "total": 68,
-        "rate": 45.6
+        "hits": 33,
+        "total": 70,
+        "rate": 47.1
       },
       "momentum": {
-        "hits": 41,
-        "total": 83,
-        "rate": 49.4
+        "hits": 42,
+        "total": 86,
+        "rate": 48.8
       }
     },
     "windowDays": {

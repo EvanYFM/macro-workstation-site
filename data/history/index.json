@@ -287,6 +287,14 @@
       "relativeChange": "留存现有快照；各字段以原始数据日期为准",
       "directionChange": "详见当次快照",
       "markdownPath": "/reports/2026-12-07.md"
+    },
+    {
+      "date": "2026-12-11",
+      "mainConflict": "工业金属领涨、能源走弱（日变化，行情截至 2026-12-11；COMEX 与 BRN 为最近收盘，国内时段刷新可能含盘中），但2Y 持平、10Y +1bp，曲线趋陡",
+      "confidence": "中",
+      "relativeChange": "留存现有快照；各字段以原始数据日期为准",
+      "directionChange": "详见当次快照",
+      "markdownPath": "/reports/2026-12-11.md"
     }
   ]
 }
