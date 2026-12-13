@@ -34,7 +34,9 @@ jobs:
             new Function(js[1]);
           }
           const latest = JSON.parse(readFileSync('data/latest.json', 'utf8'));
-          assert(manifest.checkedAt === latest.asOf, 'manifest.latestDate does not match data/latest.json');
+          assert(manifest.checkedAt === latest.asOf, 'manifest.checkedAt does not match data/latest.json');
+          assert(manifest.snapshotCount === manifest.historyDates.length, 'incorrect snapshot count');
+          assert(JSON.stringify(manifest.snapshotDates) === JSON.stringify(manifest.historyDates), 'snapshot dates differ from history');
           const hist = readdirSync('data/history').filter(f => f.endsWith('.json') && f !== 'index.json').sort();
           assert(JSON.stringify(manifest.historyDates) === JSON.stringify(hist.map(f => f.replace(/\.json$/, ''))), 'history files out of sync with manifest');
           for (const d of manifest.historyDates) assert(existsSync('reports/' + d + '.md'), 'missing report for ' + d);
