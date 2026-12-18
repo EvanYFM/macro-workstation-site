@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-18T06:54:17.588Z",
+  "generatedAt": "2026-12-18T07:33:44.900Z",
   "proxies": {
     "gold": "gold",
-    "silver": "silver",
     "oil": "brent",
     "bonds": "ust10",
     "usd": "dxy"
@@ -14,20 +13,6 @@
       "date": "2026-09-09",
       "checkDate": "2026-09-17",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -4.27,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": false,
-          "pastUp": null,
-          "callPrev": null
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -57,27 +42,13 @@
           "callPrev": null
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-09-14",
       "checkDate": "2026-09-21",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": 3.68,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -108,26 +79,12 @@
         }
       ],
       "hits": 1,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-09-15",
       "checkDate": "2026-09-22",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": 3.03,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -158,27 +115,13 @@
         }
       ],
       "hits": 0,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-09-17",
       "checkDate": "2026-09-28",
       "rows": [
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -4.13,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bear"
-        },
-        {
           "asset": "oil",
           "name": "原油",
           "call": "bull",
@@ -207,28 +150,14 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 2,
-      "total": 3
+      "hits": 1,
+      "total": 2
     },
     {
       "date": "2026-09-20",
       "checkDate": "2026-09-28",
       "rows": [
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -4.13,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
-        {
           "asset": "oil",
           "name": "原油",
           "call": "bull",
@@ -257,27 +186,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 2,
-      "total": 3
+      "hits": 1,
+      "total": 2
     },
     {
       "date": "2026-09-21",
       "checkDate": "2026-09-28",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -7.65,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -307,27 +222,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-09-22",
       "checkDate": "2026-10-08",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -10.24,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": null,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -357,27 +258,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-09-23",
       "checkDate": "2026-10-08",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -9.99,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.563,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -407,27 +294,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-09-28",
       "checkDate": "2026-10-08",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -4.12,
-          "hit": true,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.944,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -457,27 +330,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-10-08",
       "checkDate": "2026-10-19",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -2.71,
-          "hit": true,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.95,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -507,27 +366,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 2,
-      "total": 3
+      "hits": 1,
+      "total": 2
     },
     {
       "date": "2026-10-12",
       "checkDate": "2026-10-19",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -5.76,
-          "hit": true,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.864,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -557,27 +402,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 2,
-      "total": 3
+      "hits": 1,
+      "total": 2
     },
     {
       "date": "2026-10-19",
       "checkDate": "2026-10-26",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "中性偏空",
-          "changePct": -5.63,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.708,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -607,8 +438,8 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 2,
-      "total": 3
+      "hits": 1,
+      "total": 2
     },
     {
       "date": "2026-10-26",
@@ -673,20 +504,6 @@
       "checkDate": "2026-11-08",
       "rows": [
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": -4.75,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.367,
-          "up": false,
-          "pastUp": true,
-          "callPrev": null
-        },
-        {
           "asset": "bonds",
           "name": "债券",
           "call": "bear",
@@ -716,7 +533,7 @@
         }
       ],
       "hits": 0,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-10-29",
@@ -758,20 +575,6 @@
       "date": "2026-11-01",
       "checkDate": "2026-11-08",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 5.41,
-          "hit": false,
-          "labCall": "bull",
-          "labHit": true,
-          "labPercentile": 0.147,
-          "up": true,
-          "pastUp": false,
-          "callPrev": null
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -816,7 +619,7 @@
         }
       ],
       "hits": 2,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-02",
@@ -835,20 +638,6 @@
           "up": false,
           "pastUp": true,
           "callPrev": null
-        },
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": -2.31,
-          "hit": false,
-          "labCall": "bull",
-          "labHit": false,
-          "labPercentile": 0.167,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bear"
         },
         {
           "asset": "oil",
@@ -894,7 +683,7 @@
         }
       ],
       "hits": 1,
-      "total": 5
+      "total": 4
     },
     {
       "date": "2026-11-08",
@@ -906,20 +695,6 @@
           "call": "bear",
           "callLabel": "偏空",
           "changePct": -4.63,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.368,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bull"
-        },
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": -5.43,
           "hit": true,
           "labCall": "neutral",
           "labHit": null,
@@ -957,8 +732,8 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 4,
-      "total": 4
+      "hits": 3,
+      "total": 3
     },
     {
       "date": "2026-11-15",
@@ -1015,20 +790,6 @@
           "callPrev": null
         },
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": -14.39,
-          "hit": true,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.881,
-          "up": false,
-          "pastUp": false,
-          "callPrev": null
-        },
-        {
           "asset": "bonds",
           "name": "债券",
           "call": "bear",
@@ -1057,27 +818,13 @@
           "callPrev": "bull"
         }
       ],
-      "hits": 3,
-      "total": 4
+      "hits": 2,
+      "total": 3
     },
     {
       "date": "2026-11-20",
       "checkDate": "2026-11-30",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 6.46,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.795,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1122,26 +869,12 @@
         }
       ],
       "hits": 1,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-21",
       "checkDate": "2026-11-30",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 7.85,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.717,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "bonds",
           "name": "债券",
@@ -1172,26 +905,12 @@
         }
       ],
       "hits": 0,
-      "total": 3
+      "total": 2
     },
     {
       "date": "2026-11-22",
       "checkDate": "2026-11-30",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 7.76,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.708,
-          "up": true,
-          "pastUp": true,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1236,26 +955,12 @@
         }
       ],
       "hits": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-23",
       "checkDate": "2026-11-30",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 7.76,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.7,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1300,26 +1005,12 @@
         }
       ],
       "hits": 0,
-      "total": 4
+      "total": 3
     },
     {
       "date": "2026-11-24",
       "checkDate": "2026-12-01",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bear",
-          "callLabel": "偏空",
-          "changePct": 4.05,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.75,
-          "up": true,
-          "pastUp": true,
-          "callPrev": "bear"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1336,7 +1027,7 @@
         }
       ],
       "hits": 0,
-      "total": 2
+      "total": 1
     },
     {
       "date": "2026-11-25",
@@ -1378,20 +1069,6 @@
       "date": "2026-11-30",
       "checkDate": "2026-12-07",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": 3.53,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.732,
-          "up": true,
-          "pastUp": true,
-          "callPrev": null
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1435,8 +1112,8 @@
           "callPrev": null
         }
       ],
-      "hits": 3,
-      "total": 4
+      "hits": 2,
+      "total": 3
     },
     {
       "date": "2026-12-01",
@@ -1457,20 +1134,6 @@
           "callPrev": null
         },
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": 0.09,
-          "hit": true,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.672,
-          "up": true,
-          "pastUp": false,
-          "callPrev": "bull"
-        },
-        {
           "asset": "oil",
           "name": "原油",
           "call": "bear",
@@ -1485,27 +1148,13 @@
           "callPrev": "bear"
         }
       ],
-      "hits": 3,
-      "total": 3
+      "hits": 2,
+      "total": 2
     },
     {
       "date": "2026-12-06",
       "checkDate": "2026-12-13",
       "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": -5.29,
-          "hit": false,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.983,
-          "up": false,
-          "pastUp": true,
-          "callPrev": "bull"
-        },
         {
           "asset": "oil",
           "name": "原油",
@@ -1522,28 +1171,6 @@
         }
       ],
       "hits": 1,
-      "total": 2
-    },
-    {
-      "date": "2026-12-07",
-      "checkDate": "2026-12-14",
-      "rows": [
-        {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": -5.39,
-          "hit": false,
-          "labCall": "bear",
-          "labHit": true,
-          "labPercentile": 0.968,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bull"
-        }
-      ],
-      "hits": 0,
       "total": 1
     },
     {
@@ -1555,7 +1182,7 @@
           "name": "黄金",
           "call": "bull",
           "callLabel": "偏多",
-          "changePct": -1.66,
+          "changePct": -1.74,
           "hit": false,
           "labCall": "neutral",
           "labHit": null,
@@ -1565,25 +1192,11 @@
           "callPrev": null
         },
         {
-          "asset": "silver",
-          "name": "白银",
-          "call": "bull",
-          "callLabel": "偏多",
-          "changePct": -3,
-          "hit": false,
-          "labCall": "neutral",
-          "labHit": null,
-          "labPercentile": 0.734,
-          "up": false,
-          "pastUp": false,
-          "callPrev": "bull"
-        },
-        {
           "asset": "oil",
           "name": "原油",
           "call": "bear",
           "callLabel": "中性偏空",
-          "changePct": 5.16,
+          "changePct": 5.06,
           "hit": false,
           "labCall": "neutral",
           "labHit": null,
@@ -1594,7 +1207,7 @@
         }
       ],
       "hits": 0,
-      "total": 3
+      "total": 2
     }
   ],
   "byAsset": {
@@ -1609,7 +1222,7 @@
         "rate": 50
       },
       "avgFavorable": 5.32,
-      "avgAdverse": 2.53,
+      "avgAdverse": 2.55,
       "benchmarks": {
         "bull": {
           "hits": 3,
@@ -1634,42 +1247,6 @@
       },
       "edgeVsBestBenchmark": -14.2
     },
-    "silver": {
-      "name": "白银",
-      "total": 27,
-      "hits": 14,
-      "hitRate": 51.9,
-      "lab": {
-        "hits": 7,
-        "total": 8,
-        "rate": 87.5
-      },
-      "avgFavorable": 5.86,
-      "avgAdverse": 5.13,
-      "benchmarks": {
-        "bull": {
-          "hits": 10,
-          "total": 27,
-          "rate": 37
-        },
-        "bear": {
-          "hits": 17,
-          "total": 27,
-          "rate": 63
-        },
-        "persist": {
-          "hits": 11,
-          "total": 22,
-          "rate": 50
-        },
-        "momentum": {
-          "hits": 12,
-          "total": 26,
-          "rate": 46.2
-        }
-      },
-      "edgeVsBestBenchmark": -11.1
-    },
     "oil": {
       "name": "原油",
       "total": 24,
@@ -1681,7 +1258,7 @@
         "rate": 100
       },
       "avgFavorable": 6.5,
-      "avgAdverse": 3.62,
+      "avgAdverse": 3.61,
       "benchmarks": {
         "bull": {
           "hits": 16,
@@ -1780,35 +1357,35 @@
     }
   },
   "summary": {
-    "samples": 32,
-    "hits": 46,
-    "total": 95,
-    "hitRate": 48.4,
+    "samples": 31,
+    "hits": 32,
+    "total": 68,
+    "hitRate": 47.1,
     "lab": {
-      "hits": 21,
-      "total": 33,
-      "rate": 63.6
+      "hits": 14,
+      "total": 25,
+      "rate": 56
     },
     "benchmarks": {
       "bull": {
-        "hits": 51,
-        "total": 95,
-        "rate": 53.7
+        "hits": 41,
+        "total": 68,
+        "rate": 60.3
       },
       "bear": {
-        "hits": 44,
-        "total": 95,
-        "rate": 46.3
+        "hits": 27,
+        "total": 68,
+        "rate": 39.7
       },
       "persist": {
-        "hits": 34,
-        "total": 74,
-        "rate": 45.9
+        "hits": 23,
+        "total": 52,
+        "rate": 44.2
       },
       "momentum": {
-        "hits": 45,
-        "total": 92,
-        "rate": 48.9
+        "hits": 33,
+        "total": 66,
+        "rate": 50
       }
     },
     "windowDays": {
@@ -1817,9 +1394,14 @@
       "max": 16
     },
     "coverage": {
-      "judgedAssets": 5,
-      "trackedAssets": 5,
+      "judgedAssets": 4,
+      "trackedAssets": 4,
       "retiredAssets": [
+        {
+          "key": "silver",
+          "name": "白银",
+          "note": "COMEX 白银已于 2026-12-18 从商品观察中剔除，不再产出方向判断"
+        },
         {
           "key": "stocks",
           "name": "股票",

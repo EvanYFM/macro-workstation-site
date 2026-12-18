@@ -1,21 +1,21 @@
 {
   "title": "宏观交易工作台",
-  "asOf": "2026-12-18T14:54:16+08:00",
+  "asOf": "2026-12-18T15:33:44+08:00",
   "comparisonDate": "2026-12-14",
   "confidence": "中",
   "staleCount": 9,
   "regime": "工业金属强 · 能源弱 · 2Y +10bp、10Y +9bp，曲线趋平",
   "mainConflict": "工业金属领涨、能源走弱（日变化，行情截至 2026-12-18；COMEX 与 BRN 为最近收盘，国内时段刷新可能含盘中），但2Y +10bp、10Y +9bp，曲线趋平",
-  "summary": "商品内部：工业金属 +1.26%、贵金属 -1.11%、能源 -2.43%。黄金 -1.18%、白银 -1.04%、COMEX 铜 +0.70%、Brent -2.43%。美国 2Y +10bp 至 4.810%，10Y +9bp 至 4.990%；DXY -0.15%。上述均为日变化，各品种价格截止时间不同，不构成同一收盘窗口的横截面排序。同时2Y +10bp、10Y +9bp，曲线趋平。权益与汇率水位见美股站，本页只做宏观定价。",
+  "summary": "商品内部：工业金属 +0.93%、贵金属 -1.26%、能源 -2.52%。黄金 -1.26%、COMEX 铜 +0.93%、Brent -2.52%。美国 2Y +10bp 至 4.810%，10Y +9bp 至 4.990%；DXY -0.05%。上述均为日变化，各品种价格截止时间不同，不构成同一收盘窗口的横截面排序。同时2Y +10bp、10Y +9bp，曲线趋平。权益与汇率水位见美股站，本页只做宏观定价。",
   "keyChanges": [
     {
       "title": "工业金属领涨，能源落后",
-      "detail": "贵金属 -1.11%、能源 -2.43%、工业金属 +1.26%；三类不可归为同一需求信号。",
+      "detail": "贵金属 -1.26%、能源 -2.52%、工业金属 +0.93%；三类不可归为同一需求信号。",
       "tone": "loose"
     },
     {
       "title": "商品方向分化，驱动需要拆分",
-      "detail": "黄金 -1.18%、白银 -1.04%、Brent -2.43%、伦敦锡 +1.83%；贵金属、能源和工业金属不可归为同一需求信号。",
+      "detail": "黄金 -1.26%、Brent -2.52%、COMEX 铜 +0.93%；贵金属、能源和工业金属不可归为同一需求信号。",
       "tone": "warning"
     },
     {
@@ -25,38 +25,28 @@
     },
     {
       "title": "周度与月度视角：宏观变化看周期",
-      "detail": "COMEX 铜 周+1.12%、月-3.12%；COMEX 黄金 周-1.42%、月+0.14%；COMEX 白银 周-0.97%、月-3.27%；BRN 原油 周+3.20%、月-4.89%；DXY 周+0.36%、月+1.92%；USDJPY 周-0.34%、月+0.82%；美国 2Y 国债利率 周+3bp、月+1bp；美国 10Y 国债利率 周+6bp、月-8bp。日变动更多是噪音，方向与持续性按周和月确认；科创50、恒生科技、USDCNH、3M SOFR 隐含利率与伦敦锡的源不提供可用历史，不做周月外推。",
+      "detail": "COMEX 铜 周+1.35%、月-2.90%；COMEX 黄金 周-1.50%、月+0.05%；BRN 原油 周+3.10%、月-4.98%；DXY 周+0.46%、月+2.02%；USDJPY 周-0.23%、月+0.92%；美国 2Y 国债利率 周+3bp、月+1bp；美国 10Y 国债利率 周+6bp、月-8bp。日变动更多是噪音，方向与持续性按周和月确认；源不提供可用历史的品种不做周月外推。",
       "tone": "warning"
     }
   ],
   "assetDirections": {
     "gold": {
       "direction": "中性",
-      "reason": "黄金下跌 -1.18%，10Y TIPS +5bp 至 2.86%；价格方向仍需美元、通胀和持仓确认。当前判定中性。",
-      "realized": "日 -1.18%、5 日 -1.42%（截至 2026-12-18）",
+      "reason": "黄金下跌 -1.26%，10Y TIPS +5bp 至 2.86%；价格方向仍需美元、通胀和持仓确认。当前判定中性。",
+      "realized": "日 -1.26%、5 日 -1.50%（截至 2026-12-18）",
       "drivers": [
         "10Y TIPS +5bp 至 2.86%",
-        "DXY -0.15%"
-      ],
-      "horizon": "7 个自然日"
-    },
-    "silver": {
-      "direction": "中性",
-      "reason": "白银下跌 -1.04%，与黄金同向；工业需求与风险偏好仍需确认。当前判定中性。",
-      "realized": "日 -1.04%、5 日 -0.97%（截至 2026-12-18）",
-      "drivers": [
-        "与黄金同向",
-        "铜 +0.70%"
+        "DXY -0.05%"
       ],
       "horizon": "7 个自然日"
     },
     "oil": {
       "direction": "中性",
-      "reason": "Brent下跌 -2.43% 至 $87.48；供给风险、库存与月差仍需确认。当前判定中性（价格与宏观信号背离）。",
-      "realized": "日 -2.43%、5 日 +3.20%（截至 2026-12-18）",
+      "reason": "Brent下跌 -2.52% 至 $87.40；供给风险、库存与月差仍需确认。当前判定中性（价格与宏观信号背离）。",
+      "realized": "日 -2.52%、5 日 +3.10%（截至 2026-12-18）",
       "drivers": [
-        "Brent 5 日 +3.20%",
-        "美国商业原油库存 4.246 亿桶"
+        "Brent 5 日 +3.10%",
+        "美国商业原油库存 4.225 亿桶"
       ],
       "horizon": "7 个自然日"
     },
@@ -72,11 +62,11 @@
     },
     "usd": {
       "direction": "中性",
-      "reason": "DXY下跌 -0.15%；2Y +10bp、10Y +9bp，利差与风险偏好需共同确认。当前判定中性（价格与宏观信号背离）。",
-      "realized": "日 -0.15%、5 日 +0.36%（截至 2026-12-18）",
+      "reason": "DXY下跌 -0.05%；2Y +10bp、10Y +9bp，利差与风险偏好需共同确认。当前判定中性（价格与宏观信号背离）。",
+      "realized": "日 -0.05%、5 日 +0.46%（截至 2026-12-18）",
       "drivers": [
         "2Y +10bp、10Y +9bp",
-        "USDCNH -0.10%"
+        "USDCNH -0.07%"
       ],
       "horizon": "7 个自然日"
     }
@@ -99,8 +89,8 @@
       "status": "fresh",
       "confidence": "高",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.312Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.312Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.075Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.075Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -123,8 +113,8 @@
       "status": "fresh",
       "confidence": "高",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.312Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.312Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.075Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.075Z",
       "lastAttemptStatus": "updated",
       "timing": "coincident",
       "freq": "日",
@@ -147,8 +137,8 @@
       "status": "fresh",
       "confidence": "高",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.312Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.312Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.075Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.075Z",
       "lastAttemptStatus": "updated",
       "timing": "coincident",
       "freq": "日",
@@ -171,8 +161,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.312Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.312Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.075Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.075Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -195,8 +185,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.314Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.314Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.076Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.076Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -219,8 +209,8 @@
       "status": "fresh",
       "confidence": "高",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:46.887Z",
-      "lastSuccessAt": "2026-12-18T06:53:46.887Z",
+      "lastAttemptAt": "2026-12-18T07:33:14.758Z",
+      "lastSuccessAt": "2026-12-18T07:33:14.758Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -243,8 +233,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:46.887Z",
-      "lastSuccessAt": "2026-12-18T06:53:46.887Z",
+      "lastAttemptAt": "2026-12-18T07:33:14.758Z",
+      "lastSuccessAt": "2026-12-18T07:33:14.758Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -267,8 +257,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.314Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.314Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.076Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.076Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -291,8 +281,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.314Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.314Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.076Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.076Z",
       "lastAttemptStatus": "updated",
       "change5d": 24,
       "change5dRef": "2026-12-11",
@@ -319,8 +309,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.314Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.314Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.076Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.076Z",
       "lastAttemptStatus": "updated",
       "change5d": 1,
       "change5dRef": "2026-12-11",
@@ -347,8 +337,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.314Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.314Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.076Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.076Z",
       "lastAttemptStatus": "updated",
       "change5d": 9,
       "change5dRef": "2026-12-11",
@@ -375,8 +365,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.320Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.320Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.081Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.081Z",
       "lastAttemptStatus": "updated",
       "change5d": -8,
       "change5dRef": "2026-12-11",
@@ -403,8 +393,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.321Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.321Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.082Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.082Z",
       "lastAttemptStatus": "updated",
       "pctChange": -1.581,
       "timing": "coincident",
@@ -414,10 +404,10 @@
     {
       "id": "brent",
       "name": "Brent",
-      "value": 87.4800033569336,
-      "displayValue": "$87.48",
+      "value": 87.4000015258789,
+      "displayValue": "$87.40",
       "previous": 89.66000366210938,
-      "change": "-$2.18",
+      "change": "-$2.26",
       "frequency": "日频",
       "dataDate": "2026-12-18",
       "lag": "窗口内可用，非实时承诺",
@@ -428,8 +418,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:46.887Z",
-      "lastSuccessAt": "2026-12-18T06:53:46.887Z",
+      "lastAttemptAt": "2026-12-18T07:33:14.758Z",
+      "lastSuccessAt": "2026-12-18T07:33:14.758Z",
       "lastAttemptStatus": "updated",
       "timing": "coincident",
       "freq": "日",
@@ -452,8 +442,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.321Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.321Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.082Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.082Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "周",
@@ -476,8 +466,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.321Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.321Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.082Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.082Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "周",
@@ -500,8 +490,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:46.887Z",
-      "lastSuccessAt": "2026-12-18T06:53:46.887Z",
+      "lastAttemptAt": "2026-12-18T07:33:14.758Z",
+      "lastSuccessAt": "2026-12-18T07:33:14.758Z",
       "lastAttemptStatus": "updated",
       "seriesBreak": {
         "at": "2026-09-17",
@@ -530,8 +520,8 @@
       "status": "fresh",
       "confidence": "中",
       "healthStatus": "fresh",
-      "lastAttemptAt": "2026-12-18T06:53:45.321Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.321Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.082Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.082Z",
       "lastAttemptStatus": "updated",
       "timing": "leading",
       "freq": "日",
@@ -542,8 +532,8 @@
       "name": "银行信贷总额",
       "symbol": "H.8 Total Bank Credit",
       "frequency": "周频",
-      "lastAttemptAt": "2026-12-18T06:53:45.321Z",
-      "lastSuccessAt": "2026-12-18T06:53:45.321Z",
+      "lastAttemptAt": "2026-12-18T07:33:09.082Z",
+      "lastSuccessAt": "2026-12-18T07:33:09.082Z",
       "lastAttemptStatus": "updated",
       "previous": 20.2040696,
       "value": 20.1963835,
@@ -608,10 +598,10 @@
         "note": "风险与信用两个子指数；杠杆子指数在 FRED 已停更，不展示。"
       },
       "crossCheck": {
-        "detail": "NFCI 周变化 -0.004（放松，数据日 2026-12-11）、HY OAS 5 日 +28bp（数据日 2026-12-10）",
-        "verdict": "背离：信用利差走阔但综合金融条件仍在放松，需查是否单一行业事件",
+        "detail": "NFCI 周变化 -0.004（放松，数据日 2026-12-11）、HY OAS 5 日 +24bp（数据日 2026-12-16）",
+        "verdict": "背离：信用利差走阔但综合金融条件仍在放松，需查是否单一行业事件；但两者数据日相差 5 天，该背离可能是周频滞后造成，不宜当作结构性分歧",
         "agreement": false,
-        "lagDays": 1
+        "lagDays": 5
       },
       "lag": "窗口内可用，非实时承诺",
       "healthStatus": "fresh",
@@ -718,8 +708,8 @@
       "pricing": "名义与实际长端利率同步上行，绝对水平仍高。",
       "transmission": "黄金、长债和高估值权益的贴现压力略缓和，尚未反转。",
       "support": "10Y Treasury 同期 +9bp 至 4.99%。",
-      "counterEvidence": "黄金 -1.18%、白银 -1.04%，贵金属内部出现同向。",
-      "conclusion": "实际贴现压力增强，但贵金属仍需美元、通胀和持仓共同确认。",
+      "counterEvidence": "黄金 -1.26%，美元指数 -0.05%。",
+      "conclusion": "实际贴现压力增强，但黄金仍需美元、通胀和持仓共同确认。",
       "validation": "TIPS 跌破 2.30% 且美元不走强。",
       "invalidation": "TIPS 回到 2.40% 上方。"
     },
@@ -770,14 +760,14 @@
     },
     {
       "indicatorId": "brent",
-      "fact": "Brent -2.43% 至 $87.48，数据日 2026-12-18。",
+      "fact": "Brent -2.52% 至 $87.40，数据日 2026-12-18。",
       "actor": "产油国、炼厂、运输与能源消费者",
       "shockType": "能源供给冲击",
       "horizon": "数日至数月",
       "policyResponse": "若油价传导到核心通胀，美联储转鸽门槛上升。",
       "pricing": "能源风险溢价快速回补。",
       "transmission": "利多油气链和通胀对冲，未必利多铜等需求型商品。",
-      "support": "黄金 -1.18%、白银 -1.04%、实际利率上升，商品内部并非一致的宽松交易。",
+      "support": "黄金 -1.26%、COMEX 铜 +0.93%、实际利率上升，商品内部并非一致的宽松交易。",
       "counterEvidence": "EIA 库存细项本次未可靠读取。",
       "conclusion": "原油偏多，但必须等待库存与月差确认。",
       "validation": "Brent 守住 85 美元且 EIA 去库或近月升水扩大。",
@@ -950,35 +940,29 @@
     {
       "market": "美元",
       "direction": "高位震荡",
-      "rationale": "DXY -0.15%，USDJPY -0.70%，USDCNH -0.10%；各汇率方向应分别核对，不直接推断美元融资松紧。"
+      "rationale": "DXY -0.05%，USDJPY -0.59%，USDCNH -0.07%；各汇率方向应分别核对，不直接推断美元融资松紧。"
     },
     {
       "market": "商品",
       "direction": "贵金属与能源共同走弱",
-      "rationale": "黄金 -1.18%、白银 -1.04%、Brent -2.43%；需分别核对美元、实际利率、供给和工业需求。"
+      "rationale": "黄金 -1.26%、Brent -2.52%、COMEX 铜 +0.93%；需分别核对美元、实际利率、供给和工业需求。"
     },
     {
       "market": "股票与信用",
       "direction": "工业金属偏强、信用改善",
-      "rationale": "COMEX 铜 +0.70%、伦敦锡 +1.83%；CCC-BBB OAS -1bp，需结合 BBB OAS 判断压力是否广泛化。权益内部结构见美股站。"
+      "rationale": "COMEX 铜 +0.93%；CCC-BBB OAS -1bp，需结合 BBB OAS 判断压力是否广泛化。权益内部结构见美股站。"
     }
   ],
   "commodities": [
     {
       "name": "黄金",
-      "change": "黄金 -1.18%，10Y TIPS +5bp 至 2.86%，价格方向仍需实际利率确认。",
+      "change": "黄金 -1.26%，10Y TIPS +5bp 至 2.86%，价格方向仍需实际利率确认。",
       "trigger": "TIPS < 2.30%，美元不走强，MOVE 不突破 80；反证为 TIPS > 2.40% 或 DXY 转强。",
       "direction": "中性偏空"
     },
     {
-      "name": "白银",
-      "change": "白银 -1.04%，与黄金同向；科技和工业金属信号仍需确认。",
-      "trigger": "金银继续同涨、工业金属企稳且 TIPS 下行；反证为银强金弱或风险资产转跌。",
-      "direction": "中性偏空"
-    },
-    {
       "name": "原油",
-      "change": "Brent -2.43% 至 $87.48，库存与月差仍需新增确认。",
+      "change": "Brent -2.52% 至 $87.40，库存与月差仍需新增确认。",
       "trigger": "EIA 去库或近月升水扩大且 Brent 守住 85；反证为跌回 90 下方并累库。",
       "direction": "中性偏空"
     },
@@ -1015,7 +999,7 @@
     {
       "label": "AI vs 黄金",
       "status": "工业金属占优",
-      "meaning": "COMEX 铜 +0.70%（AI 与工业需求的公开代理），贵金属均值 -1.11%；实际利率上升，黄金机会成本提高。权益侧 AI 交易强弱请查美股站。"
+      "meaning": "COMEX 铜 +0.93%（AI 与工业需求的公开代理），黄金 -1.26%；实际利率上升，黄金机会成本提高。权益侧 AI 交易强弱请查美股站。"
     },
     {
       "label": "就业结构",
@@ -1061,7 +1045,7 @@
     },
     {
       "indicator": "Brent",
-      "current": "$87.48",
+      "current": "$87.40",
       "threshold": "守住 $80",
       "meaning": "确认能源供给风险仍在。"
     },
@@ -1425,7 +1409,7 @@
             "label": "BEA via FRED · PCEC96",
             "url": "https://fred.stlouisfed.org/series/PCEC96"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 17003,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1436,7 +1420,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1456,7 +1440,7 @@
             "label": "NY Fed / Philadelphia Fed via FRED · GACDISA066MSFRBNY/GACDFSA066MSFRBPHI",
             "url": "https://fred.stlouisfed.org/series/GACDISA066MSFRBNY"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 15.9,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1467,7 +1451,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1499,7 +1483,7 @@
             "label": "BLS via FRED · PAYEMS",
             "url": "https://fred.stlouisfed.org/series/PAYEMS"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 159209,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1508,7 +1492,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1530,7 +1514,7 @@
             "label": "BLS / Sahm via FRED · UNRATE/SAHMREALTIME",
             "url": "https://fred.stlouisfed.org/series/UNRATE"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 4,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1539,7 +1523,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1561,7 +1545,7 @@
             "label": "BLS via FRED · JTSJOL",
             "url": "https://fred.stlouisfed.org/series/JTSJOL"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 7739,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1570,7 +1554,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1590,7 +1574,7 @@
             "label": "U.S. DOL via FRED · IC4WSA",
             "url": "https://fred.stlouisfed.org/series/IC4WSA"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 187000,
           "dateBasis": "observation_period",
           "frequencyKey": "weekly",
@@ -1601,7 +1585,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1633,7 +1617,7 @@
             "label": "BLS via FRED · CPIAUCSL/CPILFESL/CPIAUCNS/CPILFENS",
             "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 337.196,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1652,7 +1636,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1674,7 +1658,7 @@
             "label": "BEA via FRED · PCEPI/PCEPILFE",
             "url": "https://fred.stlouisfed.org/series/PCEPI"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 132.703,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1693,7 +1677,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1735,8 +1719,8 @@
             "label": "Cleveland Fed Inflation Nowcasting",
             "url": "https://www.clevelandfed.org/center-for-inflation-research"
           },
-          "lastAttemptAt": "2026-12-18T06:53:53.442Z",
-          "lastSuccessAt": "2026-12-18T06:53:53.442Z",
+          "lastAttemptAt": "2026-12-18T07:33:24.975Z",
+          "lastSuccessAt": "2026-12-18T07:33:24.975Z",
           "lastAttemptStatus": "updated",
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1758,8 +1742,8 @@
             "label": "Cleveland Fed Inflation Nowcasting",
             "url": "https://www.clevelandfed.org/center-for-inflation-research"
           },
-          "lastAttemptAt": "2026-12-18T06:53:53.442Z",
-          "lastSuccessAt": "2026-12-18T06:53:53.442Z",
+          "lastAttemptAt": "2026-12-18T07:33:24.975Z",
+          "lastSuccessAt": "2026-12-18T07:33:24.975Z",
           "lastAttemptStatus": "updated",
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1779,7 +1763,7 @@
             "label": "BLS via FRED · CPIAUCSL/CPIFABSL/CPIENGSL/CUSR0000SACL1E/CUSR0000SAH1/CPILFESL",
             "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
           },
-          "lastAttemptAt": "2026-12-18T06:54:12.641Z",
+          "lastAttemptAt": "2026-12-18T07:33:39.907Z",
           "value": 3.7325072370586687,
           "dateBasis": "observation_period",
           "frequencyKey": "monthly",
@@ -1842,7 +1826,7 @@
           "publishedAt": null,
           "nextExpectedRelease": null,
           "lastAttemptStatus": "updated",
-          "lastSuccessAt": "2026-12-18T06:54:12.641Z",
+          "lastSuccessAt": "2026-12-18T07:33:39.907Z",
           "revised": false,
           "status": "fresh",
           "healthStatus": "fresh",
@@ -1911,18 +1895,18 @@
           "name": "COMEX 铜",
           "symbol": "HG=F",
           "quoteBasis": "连续期货；合约月份未核验，换月可能影响比较",
-          "lastAttemptAt": "2026-12-18T06:53:41.837Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.837Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.944Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.944Z",
           "lastAttemptStatus": "updated",
-          "value": 5.44950008392334,
-          "displayValue": "$5.4495",
+          "value": 5.461999893188477,
+          "displayValue": "$5.4620",
           "previous": 5.411499977111816,
-          "change": "+0.70%",
-          "pctChange": 0.7022102369444074,
-          "change5d": "+1.12%",
-          "change20d": "-3.12%",
-          "pctChange5d": 1.1226599674097857,
-          "pctChange20d": -3.119998508029514,
+          "change": "+0.93%",
+          "pctChange": 0.9331962725723336,
+          "change5d": "+1.35%",
+          "change20d": "-2.90%",
+          "pctChange5d": 1.3546104110302726,
+          "pctChange20d": -2.897779676649306,
           "dataDate": "2026-12-18",
           "status": "fresh",
           "source": {
@@ -1942,18 +1926,18 @@
           "name": "COMEX 黄金",
           "symbol": "GC=F",
           "quoteBasis": "连续期货；合约月份未核验，换月可能影响比较",
-          "lastAttemptAt": "2026-12-18T06:53:41.840Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.840Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.951Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.951Z",
           "lastAttemptStatus": "updated",
-          "value": 3690.699951171875,
-          "displayValue": "$3,690.70",
+          "value": 3687.5,
+          "displayValue": "$3,687.50",
           "previous": 3734.60009765625,
-          "change": "-1.18%",
-          "pctChange": -1.175497920431313,
-          "change5d": "-1.42%",
-          "change20d": "+0.14%",
-          "pctChange5d": -1.4157117475028849,
-          "pctChange20d": 0.14109214955569122,
+          "change": "-1.26%",
+          "pctChange": -1.2611818246834232,
+          "change5d": "-1.50%",
+          "change20d": "+0.05%",
+          "pctChange5d": -1.5011873789266408,
+          "pctChange20d": 0.0542667209333876,
           "dataDate": "2026-12-18",
           "status": "fresh",
           "source": {
@@ -1970,54 +1954,22 @@
           "layer": "pricing"
         },
         {
-          "id": "silver",
-          "name": "COMEX 白银",
-          "symbol": "SI=F",
-          "quoteBasis": "连续期货；合约月份未核验，换月可能影响比较",
-          "lastAttemptAt": "2026-12-18T06:53:41.841Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.841Z",
-          "lastAttemptStatus": "updated",
-          "value": 42.869998931884766,
-          "displayValue": "$42.870",
-          "previous": 43.321998596191406,
-          "change": "-1.04%",
-          "pctChange": -1.043349058107346,
-          "change5d": "-0.97%",
-          "change20d": "-3.27%",
-          "pctChange5d": -0.9747779885305308,
-          "pctChange20d": -3.267299597562271,
-          "dataDate": "2026-12-18",
-          "status": "fresh",
-          "source": {
-            "label": "Yahoo Finance SI=F",
-            "url": "https://finance.yahoo.com/quote/SI%3DF/"
-          },
-          "interpretation": "白银需要黄金、工业需求和风险偏好三重确认。",
-          "openInterestRead": null,
-          "opportunity": "机会：白银回落，仍需黄金、工业金属和风险偏好共同确认。反证：金银背离，或科技与工业金属转跌。",
-          "healthStatus": "fresh",
-          "lag": "窗口内可用，非实时承诺",
-          "timing": "coincident",
-          "freq": "日",
-          "layer": "pricing"
-        },
-        {
           "id": "brent",
           "name": "BRN 原油",
           "symbol": "BZ=F",
           "quoteBasis": "连续期货；合约月份未核验，换月可能影响比较",
-          "lastAttemptAt": "2026-12-18T06:53:41.841Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.841Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.951Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.951Z",
           "lastAttemptStatus": "updated",
-          "value": 87.4800033569336,
-          "displayValue": "$87.48",
+          "value": 87.4000015258789,
+          "displayValue": "$87.40",
           "previous": 89.66000366210938,
-          "change": "-2.43%",
-          "pctChange": -2.431407780654661,
-          "change5d": "+3.20%",
-          "change20d": "-4.89%",
-          "pctChange5d": 3.196893737389156,
-          "pctChange20d": -4.892367727513007,
+          "change": "-2.52%",
+          "pctChange": -2.520635783986203,
+          "change5d": "+3.10%",
+          "change20d": "-4.98%",
+          "pctChange5d": 3.102518564305754,
+          "pctChange20d": -4.97934514448943,
           "dataDate": "2026-12-18",
           "status": "fresh",
           "source": {
@@ -2027,33 +1979,6 @@
           "interpretation": "油价主要反映供给风险；需用库存与月差验证。",
           "openInterestRead": null,
           "opportunity": "机会：守住 85 美元且库存下降或近月升水扩大。反证：跌回 90 美元下方并伴随库存累积。",
-          "healthStatus": "fresh",
-          "lag": "窗口内可用，非实时承诺",
-          "timing": "coincident",
-          "freq": "日",
-          "layer": "pricing"
-        },
-        {
-          "id": "lmeTin",
-          "name": "伦敦锡 3M",
-          "symbol": "LME Tin 3M",
-          "value": 41250,
-          "displayValue": "$41,250",
-          "previous": 40510,
-          "change": "+1.83%",
-          "pctChange": 1.82670945445569,
-          "change5d": "—",
-          "change20d": "—",
-          "pctChange5d": null,
-          "pctChange20d": null,
-          "dataDate": "2026-12-17",
-          "status": "fresh",
-          "source": {
-            "label": "Westmetall / LME delayed data",
-            "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Sn_cash"
-          },
-          "interpretation": "锡与铜同向，工业金属需求信号一致；仍需库存和现货升贴水确认，该源只有最近两个交易日，不计算周与月变动。",
-          "opportunity": "机会：守住 41,000 美元并与库存下降共振。反证：库存回升且亚洲科技转弱。",
           "healthStatus": "fresh",
           "lag": "窗口内可用，非实时承诺",
           "timing": "coincident",
@@ -2123,8 +2048,8 @@
           "name": "1Y 美元利率掉期(OIS)",
           "symbol": "USDSB3L1Y=",
           "quoteBasis": "回退口径：12M Term SOFR（与 1Y OIS 掉期固定端存在基差，仅供参考）",
-          "lastAttemptAt": "2026-12-18T06:53:41.842Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.842Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.953Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.953Z",
           "lastAttemptStatus": "updated",
           "value": 4.6349,
           "displayValue": "4.635%",
@@ -2159,18 +2084,18 @@
           "id": "dxy",
           "name": "DXY",
           "symbol": "DX-Y.NYB",
-          "lastAttemptAt": "2026-12-18T06:53:41.841Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.841Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.952Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.952Z",
           "lastAttemptStatus": "updated",
-          "value": 105.89199829101562,
-          "displayValue": "105.892",
+          "value": 105.99400329589844,
+          "displayValue": "105.994",
           "previous": 106.05000305175781,
-          "change": "-0.15%",
-          "pctChange": -0.1489908120653925,
-          "change5d": "+0.36%",
-          "change20d": "+1.92%",
-          "pctChange5d": 0.3620473386892149,
-          "pctChange20d": 1.9172249623505173,
+          "change": "-0.05%",
+          "pctChange": -0.052805048795749925,
+          "change5d": "+0.46%",
+          "change20d": "+2.02%",
+          "pctChange5d": 0.45872538135583113,
+          "pctChange20d": 2.0154010965033216,
           "dataDate": "2026-12-18",
           "status": "fresh",
           "source": {
@@ -2189,18 +2114,18 @@
           "id": "usdjpy",
           "name": "USDJPY",
           "symbol": "JPY=X",
-          "lastAttemptAt": "2026-12-18T06:53:41.841Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.841Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.952Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.952Z",
           "lastAttemptStatus": "updated",
-          "value": 161.00900268554688,
-          "displayValue": "161.009",
+          "value": 161.1820068359375,
+          "displayValue": "161.182",
           "previous": 162.1439971923828,
-          "change": "-0.70%",
-          "pctChange": -0.6999916904042237,
-          "change5d": "-0.34%",
-          "change20d": "+0.82%",
-          "pctChange5d": -0.3410465965419707,
-          "pctChange20d": 0.8152441327894042,
+          "change": "-0.59%",
+          "pctChange": -0.5932938456573986,
+          "change5d": "-0.23%",
+          "change20d": "+0.92%",
+          "pctChange5d": -0.23396306534305455,
+          "pctChange20d": 0.9235700982118477,
           "dataDate": "2026-12-18",
           "status": "fresh",
           "source": {
@@ -2219,14 +2144,14 @@
           "id": "usdcnh",
           "name": "USDCNH",
           "symbol": "CNH=X",
-          "lastAttemptAt": "2026-12-18T06:53:41.842Z",
-          "lastSuccessAt": "2026-12-18T06:53:41.842Z",
+          "lastAttemptAt": "2026-12-18T07:33:03.952Z",
+          "lastSuccessAt": "2026-12-18T07:33:03.952Z",
           "lastAttemptStatus": "updated",
-          "value": 6.7058,
-          "displayValue": "6.7058",
+          "value": 6.7076,
+          "displayValue": "6.7076",
           "previous": 6.7123,
-          "change": "-0.10%",
-          "pctChange": -0.09683714971023272,
+          "change": "-0.07%",
+          "pctChange": -0.07002070825201055,
           "change5d": "—",
           "change20d": "—",
           "pctChange5d": null,
@@ -2250,13 +2175,13 @@
   ],
   "crossAssetRelations": [
     {
-      "title": "金银 vs 美元/实际利率",
-      "evidence": "黄金 -1.18%、白银 -1.04%，DXY -0.15%；10Y TIPS +5bp 至 2.86%。",
-      "implication": "金银方向与美元、实际利率是否一致，决定行情更偏宏观驱动还是品种自身驱动。"
+      "title": "黄金 vs 美元/实际利率",
+      "evidence": "黄金 -1.26%，DXY -0.05%；10Y TIPS +5bp 至 2.86%。",
+      "implication": "黄金方向与美元、实际利率是否一致，决定行情更偏宏观驱动还是品种自身驱动。"
     },
     {
       "title": "工业金属 vs 贵金属",
-      "evidence": "COMEX 铜 +0.70%、伦敦锡 +1.83%；黄金 -1.18%、白银 -1.04%。",
+      "evidence": "COMEX 铜 +0.93%；黄金 -1.26%。",
       "implication": "工业金属代表需求侧、贵金属代表货币与避险侧；两者同涨才说明是流动性驱动，仅贵金属强则更可能是避险或实际利率下行。"
     },
     {
@@ -2351,7 +2276,7 @@
   "fedPricingStatus": {
     "provider": "Federal Reserve FOMC calendar",
     "status": "manual_verified",
-    "checkedAt": "2026-12-18T06:54:08.694Z",
+    "checkedAt": "2026-12-18T07:33:35.969Z",
     "message": "决议前 40 天超出 14 天自算窗口（主连锚定月不可靠），保留现值。"
   },
   "validationRules": [
@@ -2368,9 +2293,9 @@
     }
   ],
   "dataHealth": {
-    "evaluatedAt": "2026-12-18T06:54:16.883Z",
+    "evaluatedAt": "2026-12-18T07:33:44.352Z",
     "counts": {
-      "fresh": 52,
+      "fresh": 50,
       "lagging": 6,
       "stale": 1,
       "missing": 0,
@@ -2378,7 +2303,7 @@
       "manual": 2,
       "scheduled": 8
     },
-    "total": 71,
+    "total": 69,
     "records": [
       {
         "key": "indicator.tips10",
@@ -2786,36 +2711,6 @@
         "reason": "窗口内可用，非实时承诺"
       },
       {
-        "key": "market.silver",
-        "id": "silver",
-        "name": "COMEX 白银",
-        "category": "market",
-        "frequency": "market_daily",
-        "date": "2026-12-18",
-        "status": "fresh",
-        "health": "fresh",
-        "source": {
-          "label": "Yahoo Finance SI=F",
-          "url": "https://finance.yahoo.com/quote/SI%3DF/"
-        },
-        "reason": "窗口内可用，非实时承诺"
-      },
-      {
-        "key": "market.lmeTin",
-        "id": "lmeTin",
-        "name": "伦敦锡 3M",
-        "category": "market",
-        "frequency": "market_daily",
-        "date": "2026-12-17",
-        "status": "fresh",
-        "health": "fresh",
-        "source": {
-          "label": "Westmetall / LME delayed data",
-          "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Sn_cash"
-        },
-        "reason": "窗口内可用，非实时承诺"
-      },
-      {
         "key": "market.ust2",
         "id": "ust2",
         "name": "美国 2Y 国债利率",
@@ -3086,6 +2981,21 @@
         "reason": "窗口内可用，非实时承诺"
       },
       {
+        "key": "china.cnRetail",
+        "id": "cnRetail",
+        "name": "社会消费品零售（当月同比）",
+        "category": "china",
+        "frequency": "monthly",
+        "date": "2026-11-01",
+        "status": "lagging",
+        "health": "lagging",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
+      },
+      {
         "key": "china.cnGdp",
         "id": "cnGdp",
         "name": "GDP（累计同比）",
@@ -3116,51 +3026,6 @@
         "reason": "等下期发布（预计 2027-01-10）；数据本身是官方最新，不算采集滞后"
       },
       {
-        "key": "china.cnIndustry",
-        "id": "cnIndustry",
-        "name": "工业增加值（当月同比）",
-        "category": "china",
-        "frequency": "monthly",
-        "date": "2026-11-01",
-        "status": "lagging",
-        "health": "lagging",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
-      },
-      {
-        "key": "china.cnRetail",
-        "id": "cnRetail",
-        "name": "社会消费品零售（当月同比）",
-        "category": "china",
-        "frequency": "monthly",
-        "date": "2026-11-01",
-        "status": "lagging",
-        "health": "lagging",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
-      },
-      {
-        "key": "china.cnFai",
-        "id": "cnFai",
-        "name": "固定资产投资（当月同比）",
-        "category": "china",
-        "frequency": "monthly",
-        "date": "2026-11-01",
-        "status": "lagging",
-        "health": "lagging",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
-      },
-      {
         "key": "china.cnPpi",
         "id": "cnPpi",
         "name": "PPI（同比）",
@@ -3176,9 +3041,39 @@
         "reason": "等下期发布（预计 2027-01-10）；数据本身是官方最新，不算采集滞后"
       },
       {
+        "key": "china.cnIndustry",
+        "id": "cnIndustry",
+        "name": "工业增加值（当月同比）",
+        "category": "china",
+        "frequency": "monthly",
+        "date": "2026-11-01",
+        "status": "lagging",
+        "health": "lagging",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
+      },
+      {
         "key": "china.cnPmiMfg",
         "id": "cnPmiMfg",
         "name": "制造业 PMI",
+        "category": "china",
+        "frequency": "monthly",
+        "date": "2026-11-01",
+        "status": "lagging",
+        "health": "lagging",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "reason": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后"
+      },
+      {
+        "key": "china.cnFai",
+        "id": "cnFai",
+        "name": "固定资产投资（当月同比）",
         "category": "china",
         "frequency": "monthly",
         "date": "2026-11-01",
@@ -3574,7 +3469,7 @@
       },
       "note": "score 为紧→松标度：-2 最紧/最不利于风险资产，+2 最松。每维度取证据分值的加权平均后「半数远离零」取整，推导链在 evidence/reason 里逐步可审。confidence ∈ 高/中/低，证据缺失时降低并写明缺口。"
     },
-    "generatedAt": "2026-12-18T06:54:16.889Z",
+    "generatedAt": "2026-12-18T07:33:44.358Z",
     "dimensions": [
       {
         "id": "capacity",
@@ -3992,14 +3887,14 @@
     "signalNote": "现货（纽约收盘 23:00Z）与期货（CME 结算 04:00Z）不同时点，当期基差仅作构成核对，不用于方向判断。换月后历史还会整段重算，跨期比较不可用。",
     "seriesNote": "两条序列的时间戳口径不同（外汇日线为纽约收盘、期货为 CME 结算），逐日配对会产生 ±1 天错配，因此不展示趋势线，只看当期值与构成。",
     "asOf": "2026-12-18",
-    "spot": 1.0739984512329102,
-    "futures": 1.0778000354766846,
+    "spot": 1.0728462934494019,
+    "futures": 1.0763499736785889,
     "expiry": "2027-03-15",
     "days": 87,
-    "fwdAnnualPct": 1.49,
-    "impliedDiffBp": 149,
+    "fwdAnnualPct": 1.37,
+    "impliedDiffBp": 137,
     "actualDiffBp": 168,
-    "basisBp": -19,
+    "basisBp": -31,
     "prevBasisBp": null,
     "changeBp": null,
     "changeFrom": null,
@@ -4182,8 +4077,8 @@
       },
       {
         "date": "2026-12-18",
-        "basisBp": -19,
-        "fwdAnnualPct": 1.49,
+        "basisBp": -31,
+        "fwdAnnualPct": 1.37,
         "break": true
       }
     ],
@@ -4196,8 +4091,31 @@
     "contract": "6EH27.CME"
   },
   "chinaMacro": {
-    "updatedAt": "2026-12-18T06:53:46.897Z",
+    "updatedAt": "2026-12-18T07:33:14.765Z",
     "metrics": [
+      {
+        "id": "cnRetail",
+        "period": "2026年11月份",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "displayValue": "0.5%",
+        "change": "当月 4.41 万亿元",
+        "value": 0.5,
+        "interpretation": "当月同比。东财的 SEQUENTIAL 字段口径不明（实测值与环比不符），不采用。",
+        "name": "社会消费品零售（当月同比）",
+        "group": "增长",
+        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
+        "dataDate": "2026-11-01",
+        "frequencyKey": "monthly",
+        "status": "lagging",
+        "healthStatus": "lagging",
+        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
+        "timing": "coincident",
+        "freq": "月",
+        "layer": "china"
+      },
       {
         "id": "cnGdp",
         "period": "2026年第1-3季度",
@@ -4245,75 +4163,6 @@
         "layer": "china"
       },
       {
-        "id": "cnIndustry",
-        "period": "2026年11月份",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "displayValue": "4.6%",
-        "change": "累计同比 5.2%",
-        "value": 4.6,
-        "interpretation": "当月同比（规模以上工业）。生产端改善需要订单、库存与终端消耗配合验证。",
-        "name": "工业增加值（当月同比）",
-        "group": "增长",
-        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
-        "dataDate": "2026-11-01",
-        "frequencyKey": "monthly",
-        "status": "lagging",
-        "healthStatus": "lagging",
-        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
-        "timing": "coincident",
-        "freq": "月",
-        "layer": "china"
-      },
-      {
-        "id": "cnRetail",
-        "period": "2026年11月份",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "displayValue": "0.5%",
-        "change": "当月 4.41 万亿元",
-        "value": 0.5,
-        "interpretation": "当月同比。东财的 SEQUENTIAL 字段口径不明（实测值与环比不符），不采用。",
-        "name": "社会消费品零售（当月同比）",
-        "group": "增长",
-        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
-        "dataDate": "2026-11-01",
-        "frequencyKey": "monthly",
-        "status": "lagging",
-        "healthStatus": "lagging",
-        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
-        "timing": "coincident",
-        "freq": "月",
-        "layer": "china"
-      },
-      {
-        "id": "cnFai",
-        "period": "2026年11月份",
-        "source": {
-          "label": "东方财富（转发国家统计局）",
-          "url": "https://data.eastmoney.com/cjsj/"
-        },
-        "displayValue": "-13.8%",
-        "change": "累计 39.51 万亿元",
-        "value": -13.78,
-        "interpretation": "东财当月同比口径；官方发布的累计同比（如 1—9 月）需以统计局原文为准，本站不用金额自算替代。",
-        "name": "固定资产投资（当月同比）",
-        "group": "增长",
-        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
-        "dataDate": "2026-11-01",
-        "frequencyKey": "monthly",
-        "status": "lagging",
-        "healthStatus": "lagging",
-        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
-        "timing": "coincident",
-        "freq": "月",
-        "layer": "china"
-      },
-      {
         "id": "cnPpi",
         "period": "2026年11月份",
         "source": {
@@ -4332,6 +4181,29 @@
         "status": "lagging",
         "healthStatus": "lagging",
         "lag": "等下期发布（预计 2027-01-10）；数据本身是官方最新，不算采集滞后",
+        "timing": "coincident",
+        "freq": "月",
+        "layer": "china"
+      },
+      {
+        "id": "cnIndustry",
+        "period": "2026年11月份",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "displayValue": "4.6%",
+        "change": "累计同比 5.2%",
+        "value": 4.6,
+        "interpretation": "当月同比（规模以上工业）。生产端改善需要订单、库存与终端消耗配合验证。",
+        "name": "工业增加值（当月同比）",
+        "group": "增长",
+        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
+        "dataDate": "2026-11-01",
+        "frequencyKey": "monthly",
+        "status": "lagging",
+        "healthStatus": "lagging",
+        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
         "timing": "coincident",
         "freq": "月",
         "layer": "china"
@@ -4356,6 +4228,29 @@
         "healthStatus": "lagging",
         "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
         "timing": "leading",
+        "freq": "月",
+        "layer": "china"
+      },
+      {
+        "id": "cnFai",
+        "period": "2026年11月份",
+        "source": {
+          "label": "东方财富（转发国家统计局）",
+          "url": "https://data.eastmoney.com/cjsj/"
+        },
+        "displayValue": "-13.8%",
+        "change": "累计 39.51 万亿元",
+        "value": -13.78,
+        "interpretation": "东财当月同比口径；官方发布的累计同比（如 1—9 月）需以统计局原文为准，本站不用金额自算替代。",
+        "name": "固定资产投资（当月同比）",
+        "group": "增长",
+        "nextExpectedRelease": "2027-01-15T10:00:00+08:00",
+        "dataDate": "2026-11-01",
+        "frequencyKey": "monthly",
+        "status": "lagging",
+        "healthStatus": "lagging",
+        "lag": "等下期发布（预计 2027-01-15）；数据本身是官方最新，不算采集滞后",
+        "timing": "coincident",
         "freq": "月",
         "layer": "china"
       },
@@ -4491,69 +4386,8 @@
       "narrative": "制造业 PMI 49.4（环比 +0.1pct）；生产 50.5、新订单 49.4、新出口订单 48.9，供需缺口 -1.1pct（需求弱于供给）；购进价格 49.5 − 出厂价格 46.3 = 剪刀差 3.2pct（价格传导相对顺畅）；大型 49.6 / 中型 49.8 / 小型 47.8，大中小落差 1.8pct（企业规模差异有限）；建筑业 49.5、建筑业新订单仅 45.5，是本月最弱环节之一。"
     }
   },
-  "stageViews": {
-    "week": "2026-W51",
-    "asOf": "2026-12-18",
-    "generatedAt": "2026-12-18T06:54:16.924Z",
-    "macro": {
-      "status": "partial",
-      "headline": "工业金属领涨、能源走弱（日变化，行情截至 2026-12-18；COMEX 与 BRN 为最近收盘，国内时段刷新可能含盘中），但2Y +10bp、10Y +9bp，曲线趋平",
-      "observation": "2026-12-11 → 2026-12-18（近 7 天）",
-      "supports": [
-        "工业金属领涨，能源落后（市场侧，非宏观分项）"
-      ],
-      "counters": [
-        "实际贴现率 -1（偏紧）",
-        "信用与金融条件 -1（偏紧）"
-      ],
-      "divergence": [
-        "分项方向相反：偏松侧 1 项（工业金属领涨，能源落后（市场侧，非宏观分项）），偏紧侧 2 项（实际贴现率、信用与金融条件）；这正是不能合成单一总分的理由。"
-      ],
-      "nextCheck": [
-        "美国 PCE 物价指数（BEA） · 2026-12-23（官方日程）",
-        "美国非农就业（BLS） · 2027-01-01（按节奏推算）"
-      ],
-      "invalidation": [
-        "黄金 vs 实际利率：>2.4%"
-      ],
-      "skipped": [
-        "PCE：观察期已 78 天（>75）"
-      ],
-      "dataRefs": [
-        "GDPNow 1.5%（2026Q4）",
-        "非农 -6K（2026-11）",
-        "CPI 3.7% / 2.9%（2026-11）",
-        "PCE 3.8% / 3.3%（2026-10）"
-      ]
-    },
-    "china": {
-      "status": "partial",
-      "headline": "PMI 49.4 已跌破荣枯线，工业 4.6% 维持正增，固投 -13.8% 继续收缩；景气与投资同时走弱，内需承压更明确（社零 0.5%、CPI 0.6%、DR007 1.33%）。",
-      "observation": "数据截至 2026-12-18（各项观察期不同，卡片内单独标注）",
-      "supports": [
-        "工业增加值 4.6%（2026年11月份）"
-      ],
-      "counters": [
-        "PMI 49.4 / 49.7（2026年11月份） 跌破荣枯线",
-        "固定资产投资 -13.8%（2026年11月份） 仍在收缩",
-        "社零 0.5%（2026年11月份） 增速偏低"
-      ],
-      "divergence": [
-        "工业 4.6% 与固投 -13.8% 背离：生产端与投资端不同步，不能用一个「复苏」概括。"
-      ],
-      "nextCheck": [],
-      "invalidation": [],
-      "skipped": [
-        "官方 PMI：观察期已 47 天（>45）"
-      ],
-      "external": [
-        "美国商业原油库存（不含 SPR） 4.225 亿桶（2026-12-11）",
-        "SCFIS 欧线 2497.00（2026-12-14）"
-      ]
-    }
-  },
   "cbPolicy": {
-    "updatedAt": "2026-12-18T06:53:58.882Z",
+    "updatedAt": "2026-12-18T07:33:27.649Z",
     "source": "人工核验（决议文本）+ 官方日频 / FRED（利率交叉校验）",
     "banks": [
       {
@@ -4698,11 +4532,11 @@
   "weeklyBrief": {
     "asOf": "2026-12-18",
     "previousAsOf": "2026-12-13",
-    "generatedAt": "2026-12-18T06:54:16.896Z",
+    "generatedAt": "2026-12-18T07:33:44.364Z",
     "title": "观澜宏观周报｜2026-12-18",
     "core": [
-      "美国利率整体上行：2Y 4.810%（较上期 +7bp）、10Y 4.990%（+11bp）。黄金 $3,690.70（-53.00），实际利率与贵金属的反向关系成立。",
-      "DXY 105.892（+0.38）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
+      "美国利率整体上行：2Y 4.810%（较上期 +7bp）、10Y 4.990%（+11bp）。黄金 $3,687.50（-56.20），实际利率与贵金属的反向关系成立。",
+      "DXY 105.994（+0.48）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
       "美国通胀：CPI 3.7% / 2.9%（2026-11）、PCE 3.8% / 3.3%（2026-10）。环比与同比口径不同，不能用单个月份确认趋势反转。",
       "中国：PMI 49.4 / 49.7（2026年11月份）跌破荣枯线；工业 4.6% 与固投 -13.8% 的背离仍在，生产端与投资端不同步。"
     ],
@@ -4866,46 +4700,37 @@
     "marketRows": [
       {
         "label": "黄金",
-        "current": "$3,690.70",
+        "current": "$3,687.50",
         "previous": "$3,743.70",
         "period": "2026-12-18",
-        "change": "-53.00",
-        "available": true,
-        "unchanged": false
-      },
-      {
-        "label": "白银",
-        "current": "$42.870",
-        "previous": "$43.682",
-        "period": "2026-12-18",
-        "change": "-0.81",
+        "change": "-56.20",
         "available": true,
         "unchanged": false
       },
       {
         "label": "布伦特",
-        "current": "$87.48",
+        "current": "$87.40",
         "previous": "$83.04",
         "period": "2026-12-18",
-        "change": "+4.44",
+        "change": "+4.36",
         "available": true,
         "unchanged": false
       },
       {
         "label": "COMEX 铜",
-        "current": "$5.4495",
+        "current": "$5.4620",
         "previous": "$5.4640",
         "period": "2026-12-18",
-        "change": "-0.01",
+        "change": "-0.00",
         "available": true,
         "unchanged": false
       },
       {
         "label": "DXY",
-        "current": "105.892",
+        "current": "105.994",
         "previous": "105.510",
         "period": "2026-12-18",
-        "change": "+0.38",
+        "change": "+0.48",
         "available": true,
         "unchanged": false
       },
@@ -4938,7 +4763,7 @@
       }
     ],
     "centralBanks": {
-      "updatedAt": "2026-12-18T06:53:58.882Z",
+      "updatedAt": "2026-12-18T07:33:27.649Z",
       "source": "人工核验（决议文本）+ 官方日频 / FRED（利率交叉校验）",
       "banks": [
         {
@@ -5106,7 +4931,7 @@
       }
     ],
     "health": {
-      "fresh": 52,
+      "fresh": 50,
       "lagging": 6,
       "stale": 1,
       "missing": 0,
@@ -5121,21 +4946,10 @@
         "key": "gold",
         "name": "黄金",
         "direction": "中性",
-        "realized": "日 -1.18%、5 日 -1.42%（截至 2026-12-18）",
+        "realized": "日 -1.26%、5 日 -1.50%（截至 2026-12-18）",
         "drivers": [
           "10Y TIPS +5bp 至 2.86%",
-          "DXY -0.15%"
-        ],
-        "horizon": "7 个自然日"
-      },
-      {
-        "key": "silver",
-        "name": "白银",
-        "direction": "中性",
-        "realized": "日 -1.04%、5 日 -0.97%（截至 2026-12-18）",
-        "drivers": [
-          "与黄金同向",
-          "铜 +0.70%"
+          "DXY -0.05%"
         ],
         "horizon": "7 个自然日"
       },
@@ -5143,10 +4957,10 @@
         "key": "oil",
         "name": "原油",
         "direction": "中性",
-        "realized": "日 -2.43%、5 日 +3.20%（截至 2026-12-18）",
+        "realized": "日 -2.52%、5 日 +3.10%（截至 2026-12-18）",
         "drivers": [
-          "Brent 5 日 +3.20%",
-          "美国商业原油库存 4.246 亿桶"
+          "Brent 5 日 +3.10%",
+          "美国商业原油库存 4.225 亿桶"
         ],
         "horizon": "7 个自然日"
       },
@@ -5165,75 +4979,14 @@
         "key": "usd",
         "name": "美元",
         "direction": "中性",
-        "realized": "日 -0.15%、5 日 +0.36%（截至 2026-12-18）",
+        "realized": "日 -0.05%、5 日 +0.46%（截至 2026-12-18）",
         "drivers": [
           "2Y +10bp、10Y +9bp",
-          "USDCNH -0.10%"
+          "USDCNH -0.07%"
         ],
         "horizon": "7 个自然日"
       }
     ],
-    "stageViews": {
-      "week": "2026-W51",
-      "asOf": "2026-12-18",
-      "generatedAt": "2026-12-18T06:53:58.891Z",
-      "macro": {
-        "status": "partial",
-        "headline": "工业金属领涨、能源走弱（日变化，行情截至 2026-12-18；COMEX 与 BRN 为最近收盘，国内时段刷新可能含盘中），但2Y +10bp、10Y +9bp，曲线趋平",
-        "observation": "2026-12-11 → 2026-12-18（近 7 天）",
-        "supports": [
-          "工业金属领涨，能源落后（市场侧，非宏观分项）"
-        ],
-        "counters": [
-          "实际贴现率 -1（偏紧）",
-          "信用与金融条件 -1（偏紧）"
-        ],
-        "divergence": [
-          "分项方向相反：偏松侧 1 项（工业金属领涨，能源落后（市场侧，非宏观分项）），偏紧侧 2 项（实际贴现率、信用与金融条件）；这正是不能合成单一总分的理由。"
-        ],
-        "nextCheck": [
-          "美国 PCE 物价指数（BEA） · 2026-12-23（官方日程）",
-          "美国非农就业（BLS） · 2027-01-01（按节奏推算）"
-        ],
-        "invalidation": [
-          "黄金 vs 实际利率：>2.4%"
-        ],
-        "skipped": [
-          "PCE：观察期已 78 天（>75）"
-        ],
-        "dataRefs": [
-          "GDPNow 1.5%（2026Q4）",
-          "非农 -6K（2026-11）",
-          "CPI 3.7% / 2.9%（2026-11）",
-          "PCE 3.8% / 3.3%（2026-10）"
-        ]
-      },
-      "china": {
-        "status": "partial",
-        "headline": "PMI 49.4 已跌破荣枯线，工业 4.6% 维持正增，固投 -13.8% 继续收缩；景气与投资同时走弱，内需承压更明确（社零 0.5%、CPI 0.6%、DR007 1.33%）。",
-        "observation": "数据截至 2026-12-18（各项观察期不同，卡片内单独标注）",
-        "supports": [
-          "工业增加值 4.6%（2026年11月份）"
-        ],
-        "counters": [
-          "PMI 49.4 / 49.7（2026年11月份） 跌破荣枯线",
-          "固定资产投资 -13.8%（2026年11月份） 仍在收缩",
-          "社零 0.5%（2026年11月份） 增速偏低"
-        ],
-        "divergence": [
-          "工业 4.6% 与固投 -13.8% 背离：生产端与投资端不同步，不能用一个「复苏」概括。"
-        ],
-        "nextCheck": [],
-        "invalidation": [],
-        "skipped": [
-          "官方 PMI：观察期已 47 天（>45）"
-        ],
-        "external": [
-          "美国商业原油库存（不含 SPR） 4.225 亿桶（2026-12-11）",
-          "SCFIS 欧线 2497.00（2026-12-14）"
-        ]
-      }
-    },
     "pmiDetail": {
       "period": "2026-11",
       "publishedAt": "2026-11-30",
@@ -5302,13 +5055,13 @@
       "quarter": "2026Q4",
       "v1": {
         "hits": 26,
-        "total": 65
+        "total": 68
       },
       "v2": {
         "hits": 20,
         "total": 31
       },
-      "reviewedAt": "2026-12-14T06:11:12.099Z"
+      "reviewedAt": "2026-12-18T06:54:17.588Z"
     },
     "recall": {
       "previousAsOf": "2026-12-13",
@@ -5324,7 +5077,7 @@
         {
           "text": "DXY 105.510（+0.61）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
           "target": "DXY",
-          "now": "DXY 105.892",
+          "now": "DXY 105.994",
           "verdict": "无法自动判定",
           "reason": "上期句子未含明确方向词（或同时出现涨跌），只列本期读数"
         },
@@ -5419,15 +5172,6 @@
       "sampleSize": 35,
       "rule": "分位 79% 位于中间区，不给方向"
     },
-    "silver": {
-      "direction": "中性",
-      "driver": "tips10",
-      "label": "10Y 实际利率",
-      "value": 2.86,
-      "percentile": 0.786,
-      "sampleSize": 35,
-      "rule": "分位 79% 位于中间区，不给方向"
-    },
     "oil": {
       "direction": "中性",
       "driver": "eiaCrude",
@@ -5450,7 +5194,7 @@
       "direction": "偏空",
       "driver": "dxy",
       "label": "DXY",
-      "value": 105.89199829101562,
+      "value": 105.99400329589844,
       "percentile": 0.986,
       "sampleSize": 35,
       "rule": "分位 99% ≥ 80%，按均值回归判偏空"
@@ -5606,11 +5350,6 @@
         "freq": "日",
         "layer": "pricing"
       },
-      "silver": {
-        "timing": "coincident",
-        "freq": "日",
-        "layer": "pricing"
-      },
       "copper": {
         "timing": "leading",
         "freq": "日",
@@ -5622,11 +5361,6 @@
         "layer": "pricing"
       },
       "wti": {
-        "timing": "coincident",
-        "freq": "日",
-        "layer": "pricing"
-      },
-      "lmeTin": {
         "timing": "coincident",
         "freq": "日",
         "layer": "pricing"
@@ -5774,7 +5508,7 @@
     }
   },
   "creditSupply": {
-    "asOf": "2026-12-18T14:53:41+08:00",
+    "asOf": "2026-12-18T15:33:03+08:00",
     "compout": {
       "id": "COMPOUT",
       "name": "商业票据余额（非金融）",
@@ -6467,7 +6201,7 @@
   "judgmentCard": {
     "schemaVersion": 1,
     "period": "2026-12-18",
-    "generatedAt": "2026-12-18T14:53:41+08:00",
+    "generatedAt": "2026-12-18T15:33:03+08:00",
     "dataAsOf": "2026-12-18",
     "lens": "先看流动性水位，再看信用传导，最后看资产定价。",
     "layers": [
@@ -6555,24 +6289,24 @@
           },
           {
             "name": "DXY",
-            "value": "105.892",
-            "change": "-0.15%",
+            "value": "105.994",
+            "change": "-0.05%",
             "dataDate": "2026-12-18"
           },
           {
             "name": "COMEX 黄金",
-            "value": "$3,690.70",
-            "change": "-1.18%",
+            "value": "$3,687.50",
+            "change": "-1.26%",
             "dataDate": "2026-12-18"
           }
         ]
       }
     ],
     "judgements": [
-      "美国利率分化：2Y 4.740%（较上期 +0bp）、10Y 4.880%（+0bp）。",
-      "DXY 105.540（+0.03）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
+      "美国利率整体上行：2Y 4.810%（较上期 +7bp）、10Y 4.990%（+11bp）。黄金 $3,690.70（-53.00），实际利率与贵金属的反向关系成立。",
+      "DXY 105.892（+0.38）；美元属市场结果，跨境融资条件仍需基差等独立验证。",
       "美国通胀：CPI 3.7% / 2.9%（2026-11）、PCE 3.8% / 3.3%（2026-10）。环比与同比口径不同，不能用单个月份确认趋势反转。",
-      "中国：PMI 49.4 / 49.7（2026年11月份）跌破荣枯线；工业 4.8% 与固投 -17.8% 的背离仍在，生产端与投资端不同步。"
+      "中国：PMI 49.4 / 49.7（2026年11月份）跌破荣枯线；工业 4.6% 与固投 -13.8% 的背离仍在，生产端与投资端不同步。"
     ],
     "hypotheses": [],
     "nextCheck": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:54:17.398Z",
+  "generatedAt": "2026-12-18T07:33:44.739Z",
   "source": "public/data/history",
   "series": [
     "trend",
@@ -1567,7 +1567,7 @@
         "tips10": 2.86,
         "ust10": 4.99,
         "vix": 20.38,
-        "brent": 87.4800033569336,
+        "brent": 87.4000015258789,
         "ust2": 4.81
       }
     ]
