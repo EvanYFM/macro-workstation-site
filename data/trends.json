@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:33:44.739Z",
+  "generatedAt": "2026-12-20T10:05:12.291Z",
   "source": "public/data/history",
   "series": [
     "trend",
@@ -418,6 +418,11 @@
         "date": "2026-12-17",
         "ust2": 4.81,
         "ust10": 4.99
+      },
+      {
+        "date": "2026-12-18",
+        "ust2": 4.81,
+        "ust10": 4.98
       }
     ],
     "liquidityTrend": [
@@ -993,6 +998,12 @@
         "cccOas": 13.7,
         "bbbOas": 1.29,
         "cccBbbOas": 12.41
+      },
+      {
+        "date": "2026-12-17",
+        "cccOas": 13.54,
+        "bbbOas": 1.25,
+        "cccBbbOas": 12.29
       }
     ],
     "moveTrend": [
@@ -1287,6 +1298,10 @@
       {
         "date": "2026-12-17",
         "move": 87.84
+      },
+      {
+        "date": "2026-12-18",
+        "move": 87.04
       }
     ],
     "indicatorTrend": [
@@ -1569,6 +1584,14 @@
         "vix": 20.38,
         "brent": 87.4000015258789,
         "ust2": 4.81
+      },
+      {
+        "date": "2026-12-20",
+        "tips10": 2.84,
+        "ust10": 4.98,
+        "vix": 17.39,
+        "brent": 87.80000305175781,
+        "ust2": 4.81
       }
     ]
   },
@@ -1579,9 +1602,9 @@
       "last": "2026-07-20"
     },
     "rateTrend": {
-      "points": 73,
+      "points": 74,
       "first": "2026-08-31",
-      "last": "2026-12-17"
+      "last": "2026-12-18"
     },
     "liquidityTrend": {
       "points": 21,
@@ -1589,19 +1612,19 @@
       "last": "2026-12-16"
     },
     "creditSpreadTrend": {
-      "points": 80,
+      "points": 81,
       "first": "2026-08-27",
-      "last": "2026-12-16"
-    },
-    "moveTrend": {
-      "points": 73,
-      "first": "2026-08-31",
       "last": "2026-12-17"
     },
-    "indicatorTrend": {
-      "points": 35,
-      "first": "2026-09-09",
+    "moveTrend": {
+      "points": 74,
+      "first": "2026-08-31",
       "last": "2026-12-18"
+    },
+    "indicatorTrend": {
+      "points": 36,
+      "first": "2026-09-09",
+      "last": "2026-12-20"
     }
   }
 }
