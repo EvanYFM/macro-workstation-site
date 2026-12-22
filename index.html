@@ -1520,7 +1520,8 @@ function renderOverview(){
   /* 1. 主论断盒 */
   h += '<section class="thesis rv">';
   h += '<div class="view-intro"><h1>六变量研究总览</h1></div>';
-  if (S.mainConflict) h += '<p class="sum">' + esc(S.mainConflict) + '</p>';
+  // 主判断只在 ThesisTemplate 的「判断」行出现一次：此前这里另有一段 <p class="sum">，
+  // 同一句判断在首屏连写两遍，读的人找不到焦点（已删除，见 2026-12-22 首屏去重）。
   if (S.regime) {
     var parts = String(S.regime).split(' · ').filter(Boolean);
     h += '<div class="regime">';
@@ -1529,18 +1530,9 @@ function renderOverview(){
   }
   h += renderAlertStrip();
   h += renderThesisTemplate();
-  var metaInd = ['tips10','sofrIorb','hy'].map(function(id){
-    var it = IDX[id];
-    return it ? esc(it.name) + ' <b>' + esc(it.displayValue != null ? it.displayValue : '—') + '</b>' : '';
-  }).filter(Boolean).join('<span aria-hidden="true"> · </span>');
-  var futureAll0 = (S.events || []).filter(function(e){ return Date.parse(e.time) > Date.now(); })
-    .sort(function(a, b){ return Date.parse(a.time) - Date.parse(b.time); });
-  var future0 = futureAll0[0];
-  h += '<div class="meta"><span>' + metaInd + '</span>';
-  h += '<div class="next-event">下一已核验事件<b>' + (future0
-      ? esc(future0.name) + ' · ' + esc(future0.time.slice(0, 10)) + (future0.windowEnd && future0.windowEnd > future0.time.slice(0,10) ? ' – ' + esc(future0.windowEnd) : '') + (future0.consensus ? ' · ' + esc(future0.consensus) : '')
-      : '当前日历需补充，查看官方发布日程') + '</b></div>';
-  h += '</div></section>';
+  // 三个关键读数已由上方「研究主线」三层给出（TIPS/SOFR-IORB/HY OAS），
+  // 下一事件也已由本模板「下一验证」行给出——原先这里再排一遍，与主线重复。
+  h += '</section>';
   /* 2. 合成水位 */
   h += renderScorecard();
   /* 3. 本次重要观察（反证卡置顶 + keyChanges，tone 色条） */
@@ -1593,7 +1585,9 @@ function renderOverview(){
   h += renderGoldPositioning();
   /* 7. 事件日历 */
   h += '<section class="blk rv"><h2>事件日历</h2><div class="next-event">';
-  var futureAll = futureAll0;
+  // 事件日历自算：原依赖主论断盒的 futureAll0，该变量随首屏去重一并删除，不能跨块引用
+  var futureAll = (S.events || []).filter(function(e){ return Date.parse(e.time) > Date.now(); })
+    .sort(function(a, b){ return Date.parse(a.time) - Date.parse(b.time); });
   var future = futureAll[0];
   var fmtEventTime = function(e){ return new Date(e.time).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12: false }); };
   var basisLabel = function(e){ return e.basis === 'official' ? '官方日程' : '按发布节奏推算'; };
